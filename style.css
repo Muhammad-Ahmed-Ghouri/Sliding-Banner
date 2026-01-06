@@ -1,0 +1,4752 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Asap", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body a {
+  text-decoration: none;
+}
+
+html {
+  font-size: 10px;
+}
+
+:root {
+  --primary1-color: #fafafa;
+  --primary2-color: #e0e0e0;
+  --primary3-color: #d9d9d9;
+  --primary4-color: #989ea6;
+  --primary5-color: rgba(133, 107, 106, 0.8);
+  --secondary1-color: #5c5e5f;
+  --secondary2-color: #333537;
+  --secondary3-color: #262829;
+  --secondary4-color: #000;
+  --secondary5-color: #404141;
+  --secondary6-color: #333537;
+  --danger1-color: #bd2626;
+  --danger2-color: #990000;
+  --danger3-color: rgb(255 0 0);
+  --danger4-color: #a72525;
+  --white-color: #fff;
+  --green-color: #25d366;
+  --yellow-color: rgb(234, 255, 0);
+  --dark-blue: #434396;
+  --blue-color: #0d5cc9;
+}
+
+/* <--------------- Home Page ---------------> */
+
+.dh_container {
+  width: 100%;
+}
+
+/* header  */
+
+.dh_header_container {
+  background-color: var(--danger2-color);
+}
+
+#dh_intro_line {
+  display: flex;
+  align-items: center;
+  margin: 20px auto 0 auto;
+  font-size: 12.25px;
+  font-weight: 700;
+  max-width: 1200px;
+  color: var(--white-color);
+  padding: 16.5px 30px;
+}
+
+.dh_header_div1 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.dh_header_div1 div:nth-child(1) {
+  margin: 0 50px 0 0;
+}
+
+.dh_header_div1 div span:nth-child(1) {
+  margin: 0 2px 0 0;
+}
+
+.dh_header_div1 a {
+  font-weight: 100;
+  color: var(--primary3-color);
+  text-decoration: none;
+  transition: all 0.5s ease;
+}
+
+.dh_header_div1 a:hover {
+  color: var(--white-color);
+}
+
+.dh_header_div2 {
+  display: flex;
+  cursor: pointer;
+  width: 70.7%;
+  justify-content: end;
+}
+
+#dh_navbar {
+  display: flex;
+  justify-content: end;
+  margin: 40px auto 40px auto;
+  padding: 0 30px;
+  max-width: 1200px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+#dh_navbar ul {
+  display: flex;
+  width: 100%;
+  justify-content: end;
+  align-items: center;
+  list-style-type: none;
+}
+
+.dh_nav_item {
+  font-size: 1.4em;
+  color: var(--secondary4-color);
+  padding: 12px 20px;
+  transition: all 0.5s;
+}
+
+.dh_nav_item:hover {
+  color: var(--danger2-color);
+}
+
+#dh_nav_tracking a {
+  background-color: var(--danger2-color);
+  color: var(--white-color);
+  border-radius: 3px;
+  padding: 12px 14px;
+  font-size: 1.4em;
+  margin-left: 15px;
+}
+
+.dh_navbar_hamburger img {
+  display: none;
+  height: 35px;
+  cursor: pointer;
+}
+
+/* main section */
+
+#dh_main_section {
+  position: relative;
+  height: 645px;
+  font-size: 10px;
+  overflow: hidden;
+}
+
+#dh_main_section img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.dh_main_section_background_color {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-color: var(--primary5-color);
+  opacity: 0.85;
+}
+
+.dh_main_section_content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--white-color);
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 130px 0;
+}
+
+#dh_main_section p {
+  font-size: 2.4em;
+  text-align: center;
+  font-weight: 400;
+}
+
+#dh_main_section h1 {
+  font-size: 8em;
+  margin-bottom: 43px;
+  font-weight: 600;
+}
+
+.dh_main_section_slider {
+  display: flex;
+}
+
+.dh_main_section_slider_second_image,
+.dh_main_section_second_background_color {
+  left: 100%;
+}
+
+.dh_main_section_slider_third_image,
+.dh_main_section_third_background_color {
+  left: 200%;
+}
+
+.dh_main_section_slider_fourth_image,
+.dh_main_section_fourth_background_color {
+  left: 300%;
+}
+
+.dh_main_section_slider {
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 645px;
+  animation: slide 12s infinite;
+}
+
+@keyframes slide {
+  0%,
+  25% {
+    transform: translateX(0);
+  }
+  45%,
+  60% {
+    transform: translateX(-100%);
+  }
+  70%,
+  85% {
+    transform: translateX(-200%);
+  }
+  98% {
+    transform: translateX(-300%);
+  }
+  100% {
+    transform: translateX(-300%);
+  }
+}
+
+/* subsections */
+
+#dh_subsection1_mainheader,
+#dh_service_container1_mainheader {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px 30px 20px 30px;
+  margin: 0 auto;
+  max-width: 1200px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.dh_subsection1_mainheading,
+.dh_service_container1_mainheading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.dh_subsection1_mainheading h1,
+.dh_service_container1_mainheading h1 {
+  font-size: 6em;
+  font-weight: 600;
+}
+
+.dh_subsection1_mainheading h1:nth-child(2),
+.dh_service_container1_mainheading h1:nth-child(2) {
+  color: var(--danger2-color);
+}
+
+#dh_subsection1_mainheader p {
+  text-align: center;
+  margin: 12px 0 60px 0;
+  padding: 0 32px;
+  font-size: 2em;
+}
+
+#dh_service_container1_mainheader p {
+  text-align: center;
+  margin: 12px 136px 60px;
+  padding: 0 32px;
+  font-size: 2em;
+}
+
+.dh_subsection1,
+.dh_service_container2_section {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+.dh_subsection1_container,
+.dh_service_container2_card {
+  position: relative;
+  width: 355px;
+  margin-bottom: 23px;
+}
+
+.dh_subsection1_box,
+.dh_service_container2_box {
+  border-radius: 4px;
+  height: 200px;
+  width: 355px;
+  transition: all 1s;
+  display: flex;
+  justify-content: center;
+  color: var(--white-color);
+}
+
+.dh_subsection1_box img,
+.dh_service_container2_box img {
+  width: 100%;
+  height: 200px;
+  border-radius: 5px;
+  opacity: 0.8;
+  position: absolute;
+  object-fit: cover;
+}
+
+.dh_subsection1_container_content h2,
+.dh_service_container2_content h2 {
+  font-size: 1em;
+}
+
+.dh_subsection1_container_content h2 a,
+.dh_service_container2_card h2 a {
+  font-size: 2.6em;
+  font-weight: 600;
+  color: var(--secondary4-color);
+  transition: all 0.5s;
+}
+
+.dh_subsection1_container_content h2 a:hover,
+.dh_service_container2_card h2 a:hover {
+  color: var(--danger2-color);
+}
+
+.dh_service_container2_card p {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.dh_subsection1_container_content,
+.dh_service_container2_content {
+  padding: 22px 28px 13px 28px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.dh_subsection1_container_content p,
+.dh_service_container2_card p {
+  margin-top: 20px;
+  font-size: 1.6em;
+}
+
+.dh_services_btn {
+  display: block;
+  background-color: var(--danger2-color);
+  border-radius: 3px;
+  font-weight: 700;
+  margin: 35px auto 55px auto;
+  padding: 12px 0;
+  font-size: 1.4rem;
+  cursor: pointer;
+  border: none;
+}
+
+.dh_services_btn a {
+  color: var(--white-color);
+  padding: 12px 20px;
+}
+
+#dh_subsection2 {
+  position: relative;
+  height: 650px;
+}
+
+#dh_subsection2 img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.dh_subsection2_background_color {
+  position: absolute;
+  background-color: var(--primary5-color);
+  opacity: 0.75;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+.dh_subsection2_content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  font-size: 10px;
+  color: var(--white-color);
+}
+
+.dh_subsection2_content1 h2 {
+  margin: 80px 0 15px 0;
+  font-size: 3em;
+}
+
+.dh_subsection2_content1 h1 {
+  font-size: 6em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.dh_subsection2_content1 p {
+  font-size: 2em;
+  margin: 0 170px 85px 170px;
+}
+
+.dh_subsection2_content2 {
+  display: flex;
+  justify-content: space-around;
+  font-weight: 600;
+  font-size: 10px;
+}
+
+.dh_subsection2_content2 span {
+  margin: 0 36px;
+}
+
+.dh_subsection2_content2 span p:nth-child(1) {
+  font-size: 5em;
+}
+
+.dh_subsection2_content2 span p:nth-child(2) {
+  font-size: 2.6em;
+}
+
+#dh_subsection3::before {
+  content: "- - - - -";
+  position: absolute;
+  font-weight: bolder;
+  font-size: 23px;
+}
+
+#dh_subsection3 {
+  display: flex;
+  margin: 60px auto 60px auto;
+  max-width: 1200px;
+  padding: 30px;
+}
+
+.dh_subsection3_container1 {
+  margin-top: 50px;
+  width: 77%;
+}
+
+.dh_subsection3_container1_content1 {
+  display: flex;
+}
+
+.dh_subsection3_container1_content1 h1 {
+  font-size: 6rem;
+  font-weight: 600;
+}
+
+.dh_subsection3_container1_content1 h1:nth-child(2) {
+  color: var(--danger2-color);
+}
+
+.dh_subsection3_container1_content2 p:nth-child(1) {
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 7px 0 18px 0;
+}
+
+.dh_subsection3_container1_content2 p:nth-child(2),
+.dh_subsection3_container1_content2 p:nth-child(3) {
+  letter-spacing: 0.5px;
+  margin-bottom: 23px;
+  line-height: 25px;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.dh_subsection3_container2 {
+  margin: 68px 0 0 30px;
+}
+
+.dh_subsection3_container2 h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.dh_subsection3_container2 ul {
+  font-size: 1.6rem;
+  font-weight: 400;
+  list-style: none;
+}
+
+.dh_subsection3_container2 img,
+.dh_luggage_content2 img {
+  width: 18px;
+  height: fit-content;
+  margin: 3px 10px 0 0;
+}
+
+.dh_subsection3_container2 li {
+  line-height: 23px;
+  display: flex;
+  margin-bottom: 4px;
+}
+
+.dh_subsection3_container1 button {
+  background-color: var(--danger2-color);
+  border-radius: 3px;
+  font-weight: 600;
+  padding: 12px 0;
+  font-size: 1.3rem;
+  border: none;
+  cursor: pointer;
+}
+
+.dh_subsection3_container1 button a {
+  color: var(--white-color);
+  padding: 12px 20px;
+}
+
+#dh_subsection4 {
+  position: relative;
+  height: 660px;
+  color: var(--white-color);
+}
+
+#dh_subsection4 img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.dh_subsection4_background_color {
+  position: absolute;
+  background-color: var(--secondary6-color);
+  opacity: 0.8;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+.dh_subsection4_content {
+  max-width: 880px;
+  padding: 65px 35px;
+  margin: 0 auto;
+  font-size: 10px;
+}
+
+#dh_subsection4 h2 {
+  margin: 0 auto;
+  color: var(--white-color);
+  font-size: 30px;
+  text-align: center;
+}
+
+#dh_subsection4 h1 {
+  display: block;
+  text-align: center;
+  font-size: 6em;
+  font-weight: 600;
+  margin: 25px 0 40px 0px;
+}
+
+#dh_subsection4 p:nth-child(2) {
+  font-size: 60px;
+  margin: 40px auto 0 auto;
+  width: 25px;
+  height: 70px;
+}
+
+#dh_subsection4 p:nth-child(3) {
+  text-align: center;
+  font-size: 65px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+#dh_subsection4 p:nth-child(4) {
+  margin: 0 auto 90px;
+  font-size: 2em;
+  text-align: center;
+}
+
+.dh_textwriter_name {
+  font-size: 2em;
+  text-align: center;
+}
+
+#dh_subsection5_mainheader {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 92px 35px 20px 35px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.dh_subsection5_mainheading {
+  display: flex;
+  font-size: 10px;
+}
+
+.dh_subsection5_mainheading h1 {
+  font-size: 6em;
+  font-weight: 600;
+}
+
+.dh_subsection5_mainheading h1:nth-child(2) {
+  color: var(--danger2-color);
+}
+
+#dh_subsection5_mainheader p {
+  text-align: center;
+  font-size: 2em;
+  margin: 12px 140px 60px;
+}
+
+#dh_subsection6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 20px;
+  font-size: 10px;
+}
+
+.dh_subsection6_icons {
+  display: flex;
+  justify-content: center;
+  width: 60px;
+  margin: 0 auto;
+  padding: 18px 31px;
+  border: 3px solid var(--danger2-color);
+  border-radius: 100%;
+}
+
+#dh_subsection6 a {
+  color: var(--secondary4-color);
+}
+
+#dh_subsection6 h1 {
+  margin: 17px 0;
+  font-size: 2.6em;
+  font-weight: 600;
+}
+
+#dh_subsection6 p {
+  font-size: 1.5em;
+}
+
+#dh_subsection7,
+.dh_information_boxes {
+  display: flex;
+  max-width: 1200px;
+  margin: 70px auto 0;
+  min-height: 317px;
+  color: var(--white-color);
+  position: relative;
+  justify-content: space-evenly;
+}
+
+.dh_working_section {
+  width: 35%;
+  position: relative;
+  font-size: 10px;
+}
+
+.dh_working_section img:nth-child(1) {
+  width: 100%;
+  object-fit: cover;
+  height: 317px;
+  position: absolute;
+  border-radius: 3px;
+}
+
+.dh_working_section_background_color {
+  width: 100%;
+  height: 317px;
+  background-color: var(--secondary3-color);
+  opacity: 0.82;
+  position: absolute;
+  border-radius: 3px;
+}
+
+.dh_working_section_text,
+.dh_subscribe_section_text {
+  padding: 50px 0 0 50px;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.dh_working_section_text div:nth-child(3) {
+  margin: 15px 0 13px 0;
+  align-items: flex-start;
+}
+
+.dh_working_section h1 {
+  font-size: 3.5em;
+  font-weight: 600;
+}
+
+.dh_working_section h1:nth-child(2) {
+  margin: 15px 0;
+}
+
+.dh_working_section_text h5 {
+  font-size: 1.6em;
+  font-weight: 600;
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.dh_working_section_text div span {
+  font-size: 1.6em;
+}
+
+.dh_watch {
+  position: absolute;
+  height: 215px;
+  right: -55px;
+  top: 70px;
+}
+
+.dh_subscribe_section {
+  width: 58%;
+  position: relative;
+  font-size: 10px;
+}
+
+.dh_subscribe_section img:nth-child(1) {
+  width: 100%;
+  height: 317px;
+  object-fit: cover;
+  position: absolute;
+  border-radius: 3px;
+}
+
+.dh_subscribe_section_background_color {
+  width: 100%;
+  height: 317px;
+  background-color: var(--danger3-color);
+  opacity: 0.5;
+  position: absolute;
+  border-radius: 3px;
+}
+
+.dh_subscribe_section_heading {
+  display: flex;
+}
+
+.dh_subscribe_section h1 {
+  font-size: 3.5em;
+  font-weight: 600;
+}
+
+.dh_subscribe_section h1:nth-child(1) {
+  color: var(--secondary2-color);
+}
+
+.dh_subscribe_section_input input {
+  width: 480px;
+  padding: 11px 20px;
+  border-radius: 3px;
+  font-size: 14px;
+  margin-top: 6px;
+  border: 0;
+  color: var(--primary4-color);
+  cursor: pointer;
+}
+
+.dh_subscribe_section_checkBox {
+  font-size: 1.6em;
+}
+
+.dh_subscribe_section_checkBox a {
+  color: var(--white-color);
+  transition: all 0.5s;
+}
+
+.dh_subscribe_section_checkBox a:hover {
+  color: var(--secondary4-color);
+}
+
+.dh_subscribe_section_checkBox input {
+  position: relative;
+  top: 2px;
+  width: 20px;
+  height: 15px;
+}
+
+.dh_subscribe_btn {
+  border: none;
+  background: none;
+  margin-top: 30px;
+}
+
+.dh_subscribe_btn a {
+  padding: 11px 24px;
+  font-weight: 700;
+  font-size: 1.4rem;
+  border-radius: 3px;
+  border: none;
+  cursor: pointer;
+  color: var(--primary4-color);
+  background-color: var(--secondary2-color);
+  transition: all 0.3s;
+}
+
+.dh_subscribe_btn a:hover {
+  background-color: var(--white-color);
+}
+
+/* footer */
+
+.dh_footer_container {
+  background-color: var(--secondary2-color);
+}
+
+#dh_footer_section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1200px;
+  margin: 70px auto 0;
+  color: var(--white-color);
+  padding: 70px 30px 120px 30px;
+  font-size: 10px;
+}
+
+#dh_footer_section h1 {
+  font-weight: 600;
+  font-size: 2.6em;
+  margin-bottom: 22px;
+}
+
+.dh_footer_section_box1_content1 {
+  padding: 0 50px 50px 0;
+  font-size: 1.6em;
+  line-height: 24px;
+}
+
+.dh_footer_section_box1_content1 img {
+  margin-bottom: 21px;
+}
+
+.dh_footer_section_box1_content2 {
+  display: flex;
+  padding: 0 7px;
+}
+
+.dh_footer_section_box1_content2 a:nth-child(1) img {
+  height: 38px;
+}
+
+.dh_footer_section_box1_content2 a:nth-child(2) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  margin-left: 12px;
+  background-color: var(--danger2-color);
+  border-radius: 100px;
+}
+
+.dh_footer_section_box1_content2 a:nth-child(2) img {
+  height: 21px;
+}
+
+.dh_footer_section_box2 ul {
+  font-size: 1.6rem;
+  margin: 0 0 0 10px;
+  line-height: 27px;
+}
+
+.dh_footer_section_box3 {
+  padding: 0 16px 0 0;
+}
+
+.dh_footer_section_box4_content2 {
+  background: url(../assets/footer-box.png) no-repeat center center/cover;
+}
+
+.dh_footer_section_box4_content2_text1 {
+  display: flex;
+  padding: 12px;
+}
+
+.dh_footer_section_box4_content2_text1 img {
+  height: 55px;
+  margin-right: 5px;
+}
+
+.dh_footer_section_box4_content2_text1 h2 {
+  font-size: 15px;
+  font-weight: 600;
+  text-shadow: 1px 1px 5px black;
+}
+
+.dh_footer_section_box4_content2_text1 p {
+  font-size: 1.6em;
+  text-shadow: 1px 1px 5px black;
+}
+
+.dh_footer_section_box_content_heading {
+  display: flex;
+  font-size: 1.8em;
+  align-items: center;
+}
+
+.dh_footer_section_box_content_heading img {
+  height: 12px;
+  margin-right: 6px;
+}
+
+.dh_footer_section_box_content_text {
+  margin: 10px 0 10px 18px;
+  font-size: 1.6em;
+  line-height: 26px;
+}
+
+.dh_footer_section_box3_content5 img {
+  margin-left: 18px;
+  height: 12px;
+}
+
+#dh_footer_section a {
+  color: var(--white-color);
+}
+
+#dh_footer_section .dh_footer_section_box1_content1 p a,
+#dh_footer_section .dh_footer_section_box1_content1 p {
+  color: var(--primary3-color);
+  transition: all 0.5s;
+}
+
+#dh_footer_section .dh_footer_section_box1_content1 p a:hover {
+  color: var(--white-color);
+}
+
+.dh_bottom_container {
+  background-color: var(--secondary3-color);
+}
+
+#dh_bottom_section {
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  padding: 30px;
+  max-width: 1200px;
+  font-size: 14px;
+  color: var(--primary3-color);
+}
+
+.dh_bottom_section_content1 a {
+  color: var(--primary3-color);
+  transition: all 0.5s;
+}
+
+.dh_bottom_section_content1 a:hover {
+  color: var(--white-color);
+}
+
+.dh_bottom_section_content2 ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.dh_bottom_section_content2 a {
+  color: var(--primary3-color);
+  margin: 0 0 0 30px;
+  transition: all 0.5s;
+}
+
+.dh_bottom_section_content2 a:hover {
+  color: var(--white-color);
+}
+
+.dh_whatsapp_btn a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 100px;
+  background-color: var(--green-color);
+  position: fixed;
+  left: 26px;
+  bottom: 26px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.dh_whatsapp_btn a:hover {
+  background-color: #0c7c82;
+}
+
+.dh_whatsapp_btn img {
+  height: 37px;
+}
+
+.dh_arrow_btn a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 3px;
+  background-color: var(--danger2-color);
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  cursor: pointer;
+}
+
+.dh_arrow_btn img {
+  height: 17px;
+}
+
+/* <--------------- Services Page ---------------> */
+
+.dh_banner_container {
+  background-color: var(--danger2-color);
+}
+
+.dh_page_banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  text-align: center;
+  height: 316px;
+  padding: 0 30px;
+  margin: auto;
+  font-size: 10px;
+}
+
+.dh_page_banner h1 {
+  color: white;
+  font-size: 8em;
+  font-weight: 600;
+}
+
+/* <--------------- Tracking Page ---------------> */
+
+.dh_tracker_container {
+  margin: 130px auto 65px;
+  padding: 0 30px;
+  max-width: 1200px;
+  font-size: 10px;
+}
+
+.dh_tracker_container h1 {
+  font-size: 5em;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.dh_tracker_container input {
+  background-color: var(--secondary3-color);
+  color: var(--white-color);
+  border: none;
+  padding: 11px 20px;
+  font-size: 1.4em;
+  border-radius: 3px;
+}
+
+.dh_tracker_container input::placeholder {
+  color: var(--white-color);
+}
+
+.btn-primary {
+  color: var(--white-color);
+  font-weight: 600;
+  font-size: 1.4rem;
+  padding: 11px 23px;
+  border-radius: 3px;
+  background-color: var(--danger2-color);
+}
+
+.dh_tracker_container button {
+  border: none;
+}
+
+.dh_tracker_container button a {
+  color: var(--white-color);
+  font-weight: 600;
+  padding: 11px 23px;
+  border-radius: 3px;
+  background-color: var(--danger2-color);
+}
+
+.dh_tracking_details_container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.dh_tracking_details_container1,
+.dh_tracking_details_container2 {
+  width: 50%;
+  border-radius: 7px;
+}
+
+.dh_tracking_details_container1_content1 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  border-radius: 7px;
+  border: 2px solid var(--primary2-color);
+}
+
+.dh_tracking_details_container1_content1 input {
+  color: var(--primary4-color);
+  padding: 13px 20px;
+  width: 100%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin: 1px;
+}
+
+.dh_tracking_details_container1_content1 img {
+  height: 20px;
+  position: absolute;
+  right: 20px;
+}
+
+.dh_tracking_details_container1_content2 {
+  width: 100%;
+  border-radius: 7px;
+  border: 2px solid var(--primary2-color);
+  margin-top: 5px;
+  padding: 13px 20px;
+}
+
+.dh_tracking_details_container1_content2_part1 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.dh_tracking_details_container1_content2_part1_section1 {
+  display: flex;
+  color: var(--primary4-color);
+}
+
+.dh_tracking_details_container1_content2_part1_section1 div:nth-child(2) {
+  margin-left: 10px;
+}
+
+.dh_tracking_details_container1_content2_part1_section1
+  div:nth-child(2)
+  p:nth-child(1) {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.dh_tracking_details_container1_content2_part1_section1
+  div:nth-child(2)
+  p:nth-child(2) {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.dh_tracking_details_container1_content2_part1_section2 {
+  border: 2px solid orchid;
+  width: 50px;
+  height: 60px;
+}
+
+.dh_tracking_details_container1_content2_part2 {
+  display: flex;
+  color: var(--dark-blue);
+  margin-bottom: 10px;
+}
+
+.dh_tracking_details_container1_content2_part2 p:nth-child(1) {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.dh_tracking_details_container1_content2_part2 p:nth-child(2) {
+  margin: 35px 0 0 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.dh_tracking_details_container1_content2_part3 p:nth-child(1) {
+  color: var(--primary4-color);
+  font-size: 13px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.dh_tracking_details_container1_content2_part3_shipment_status {
+  display: flex;
+  align-items: center;
+}
+
+.dh_tracking_details_container1_content2_part3_shipment_status p {
+  font-size: 22px;
+  color: var(--danger1-color);
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+.dh_tracking_details_container1_content3 {
+  display: flex;
+  margin-top: 5px;
+  padding: 13px 20px;
+  width: 100%;
+  border: 2px solid var(--primary2-color);
+  border-radius: 7px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.dh_tracking_details_container1_content3 p:nth-child(1) {
+  color: var(--secondary5-color);
+}
+
+.dh_tracking_details_container1_content3 p:nth-child(2) {
+  color: var(--danger1-color);
+  margin-left: 5px;
+}
+
+.dh_tracking_details_container1_content4 {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.dh_tracking_details_container1_content4 div {
+  border: 2px solid var(--primary2-color);
+  width: 49.7%;
+  border-radius: 7px;
+  padding: 13px 20px;
+}
+
+.dh_tracking_details_container1_content4 p {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.dh_tracking_details_container1_content4 p:nth-child(1) {
+  color: var(--secondary5-color);
+}
+
+.dh_tracking_details_container1_content4 p:nth-child(2) {
+  color: var(--danger1-color);
+}
+
+.dh_tracking_details_container1_content5 {
+  width: 100%;
+  border: 2px solid var(--primary2-color);
+  border-radius: 7px;
+  margin-top: 5px;
+  padding: 13px 20px;
+  font-weight: 500;
+  color: var(--secondary5-color);
+}
+
+.dh_tracking_details_container1_content5_contact {
+  display: flex;
+  margin-top: 5px;
+}
+
+.dh_tracking_details_container1_content5_contact a {
+  color: var(--secondary5-color);
+}
+
+.dh_tracking_details_container1_content5_contact div {
+  display: flex;
+  justify-content: center;
+  margin-right: 5px;
+}
+
+.dh_tracking_details_container1_content5_contact div img {
+  width: 20px;
+  border-radius: 100px;
+  border: 2px solid var(--blue-color);
+  padding: 2px;
+}
+
+.dh_tracking_details_container2 {
+  border: 2px solid var(--primary2-color);
+  padding: 13px 20px;
+}
+
+.dh_tracking_details_container2_part1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dh_tracking_details_container2_part1_section1 p:nth-child(1) {
+  font-size: 13px;
+  color: var(--secondary5-color);
+  font-weight: 500;
+}
+
+.dh_tracking_details_container2_part1_section1 p:nth-child(2) {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--dark-blue);
+}
+
+.dh_tracking_details_container2_part2_locations {
+  margin: 20px 0;
+}
+
+.dh_tracking_details_container2_part2_locations_area {
+  display: flex;
+  align-items: center;
+}
+
+.dh_tracking_details_container2_part2_locations_status {
+  font-size: 15px;
+  color: var(--dark-blue);
+}
+
+.dh_tracking_details_container2_part2_locations_area img {
+  width: 13px;
+  height: 13px;
+  margin-right: 3px;
+}
+
+.dh_tracking_details_container2_part2_locations_area p {
+  font-size: 12px;
+  color: var(--secondary5-color);
+}
+
+/* .dh_tracking_details_container2_part1_section2{
+    width: 45px;
+    height: 40px;
+    border: 2px solid orchid;
+  } */
+
+/* .dh_tracking_detail1 , .dh_tracking_detail2 , .dh_tracking_detail3{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .dh_tracking_detail_content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+  }
+  
+  .dh_tracking_detail_content p{
+    width: 300px;
+    text-align: center;
+  }
+  
+  .dh_tracking_detail_content h1{
+    margin: 0 auto;
+    font-weight: 500;
+    font-size: 27px;
+  }
+  
+  .dh_tracking_detail_content p:nth-child(1){
+    font-size: 29px;
+    font-weight: 600;
+  }
+  
+  .dh_tracking_detail_content p:nth-child(3){
+    font-size: 12px;
+  }
+  
+  .dh_break_line{
+    width: 100%;
+    margin: 35px 0;
+  } */
+
+/* <--------------- About Page ---------------> */
+
+#dh_about_container {
+  max-width: 1200px;
+  margin: 90px auto 50px;
+  padding: 0 30px;
+}
+
+.dh_about_container_content {
+  max-width: 600px;
+}
+
+.dh_about_container_content1 h1 {
+  font-size: 4.2rem;
+  color: var(--danger2-color);
+  font-weight: 700;
+}
+
+.dh_about_container_content2 p:nth-child(1) {
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin: 7px 0 18px 0;
+}
+
+.dh_about_container_content2 p:nth-child(2),
+.dh_about_container_content2 p:nth-child(3) {
+  letter-spacing: 0.5px;
+  margin-bottom: 23px;
+  line-height: 25px;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.dh_percentages {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  padding: 0 30px;
+  margin: auto;
+}
+
+.dh_percentage_box {
+  width: 50%;
+}
+
+.dh_first_two_percentages,
+.dh_last_two_percentages {
+  display: flex;
+}
+
+.dh_first_two_percentages .dh_percentage_box:nth-child(1),
+.dh_last_two_percentages .dh_percentage_box:nth-child(1) {
+  margin: 7px 12px 7px 0;
+}
+
+.dh_first_two_percentages .dh_percentage_box:nth-child(2),
+.dh_last_two_percentages .dh_percentage_box:nth-child(2) {
+  margin: 7px 0 7px 12px;
+}
+
+.dh_percentage_text {
+  display: flex;
+  font-size: 10px;
+}
+
+.dh_percentage_text h5 {
+  width: 50%;
+  font-size: 1.4em;
+  font-weight: 600;
+}
+
+.dh_percentage_text h5:nth-child(2) {
+  text-align: end;
+}
+
+.dh_percentage_line {
+  background-color: var(--primary3-color);
+  height: 7px;
+  border-radius: 20px;
+  margin: 8px 0;
+}
+
+.dh_percentage_red_line {
+  background-color: var(--danger2-color);
+  border-radius: 20px;
+  height: 7px;
+}
+
+.dh_percentage_red_line1 {
+  width: 99%;
+}
+
+.dh_percentage_red_line2 {
+  width: 81%;
+}
+
+.dh_percentage_red_line3 {
+  width: 97%;
+}
+
+.dh_percentage_red_line4 {
+  width: 90%;
+}
+
+.dh_cards_container {
+  background-color: var(--danger4-color);
+}
+
+.dh_cards_section {
+  max-width: 1200px;
+  margin: 25px auto;
+}
+
+.dh_cards_content {
+  color: var(--white-color);
+  text-align: center;
+  max-width: 780px;
+  margin: auto;
+  padding: 50px 0;
+  font-size: 10px;
+}
+
+.dh_cards_content h1 {
+  font-size: 6em;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+}
+
+.dh_cards_content h1:nth-child(1) {
+  color: var(--secondary4-color);
+  font-size: 27px;
+}
+
+.dh_cards_content p {
+  font-size: 2em;
+}
+
+.dh_cards_box {
+  height: fit-content;
+}
+
+.dh_cards_box h2 {
+  font-size: 10px;
+}
+
+.dh_cards_box h2 a {
+  font-size: 2.6em;
+  font-weight: 700;
+  color: var(--white-color);
+}
+
+.dh_cards_box p {
+  margin-top: 5px;
+  font-size: 1.4em;
+  color: var(--yellow-color);
+  font-weight: 600;
+}
+
+.dh_cards_box_content1 {
+  width: 356px;
+  height: 272px;
+  margin: 20px auto 0;
+  border-radius: 4px;
+}
+
+.dh_cards_box_content1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dh_cards_box_content2 {
+  padding: 22px 28px 25px 28px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.dh_cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1200px;
+  padding: 0 0 80px;
+  grid-gap: 5rem;
+}
+
+/* <--------------- FAQS Page ---------------> */
+
+.dh_details_section_heading {
+  display: flex;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 30px;
+  font-size: 10px;
+  margin-top: 100px;
+}
+
+.dh_details_section_heading h1 {
+  font-size: 3em;
+  font-weight: 600;
+}
+
+.dh_details_section_heading h1:nth-child(1) {
+  color: var(--danger2-color);
+}
+
+.dh_customer_faqs_service_section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 30px;
+}
+
+.dh_customer_faqs_service_section_details summary {
+  display: flex;
+  padding: 7px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dh_customer_faqs_service_section_details[open] summary {
+  border-bottom: 1px solid var(--primary3-color);
+}
+
+.dh_customer_faqs_service_section_details summary p {
+  color: var(--danger2-color);
+  font-size: 1.6rem;
+  padding: 8px 0;
+  transition: all 0.5s;
+}
+
+.dh_customer_faqs_service_section_details summary p:hover {
+  color: var(--secondary4-color);
+}
+
+.dh_addition_sign {
+  margin-right: 10px;
+  font-size: 25px;
+}
+
+.dh_customer_faqs_service_section_details[open] .dh_addition_sign {
+  display: none;
+}
+
+.dh_subtract_sign {
+  display: none;
+}
+
+.dh_customer_faqs_service_section_details[open] .dh_subtract_sign {
+  display: block;
+  margin-right: 10px;
+  font-size: 25px;
+}
+
+.dh_customer_faqs_service_section_details {
+  border: 1px solid var(--primary3-color);
+  border-bottom: 0;
+}
+
+.dh_customer_faqs_service_section_details7 {
+  border-bottom: 1px solid var(--primary3-color);
+}
+
+.dh_customer_faqs_service_section_details p:nth-child(2) {
+  font-size: 1.6rem;
+  padding: 14px 26px 30px 26px;
+}
+
+.dh_customer_faqs_service_section_details p a {
+  color: var(--danger2-color);
+}
+
+.dh_customer_faqs_service_section_details p a:hover {
+  color: var(--secondary4-color);
+}
+
+/* <--------------- Contact Us Page ---------------> */
+
+.dh_information_boxes {
+  min-height: fit-content;
+  padding: 0 30px;
+}
+
+.dh_information_box {
+  width: 31.4%;
+  height: 265px;
+  position: relative;
+  background-color: var(--secondary4-color);
+  opacity: 0.72;
+}
+
+.dh_information_box_bottom_img {
+  position: absolute;
+  height: 58%;
+  right: -55px;
+  top: 83px;
+}
+
+.dh_information_box_watch_bottom_img {
+  height: 58%;
+  top: 84px;
+}
+
+.dh_information_box_text {
+  width: 100%;
+  height: 100%;
+  font-size: 10px;
+  padding: 44px 46px 28px;
+}
+
+.dh_information_box_text h1 {
+  font-size: 3.5em;
+  font-weight: 600;
+}
+
+.dh_information_box_text h1:nth-child(2) {
+  font-size: 2.5em;
+  margin-top: 8px;
+}
+
+.dh_information_box_text h5 {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 1.6em;
+  font-weight: 600;
+}
+
+.dh_information_box_text div span,
+.dh_information_box_text div span a {
+  font-size: 1.6rem;
+  color: var(--primary3-color);
+  line-height: 28px;
+}
+
+.dh_information_box_text div span a:hover {
+  color: var(--primary1-color);
+}
+
+.dh_information_box_text div:nth-child(3) {
+  margin: 5px 0 8px 0;
+  padding: 0 57px 0 0;
+}
+
+.dh_contact_heading_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 680px;
+  margin: 50px auto 0;
+  padding: 0 30px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.dh_contact_heading_section h1:nth-child(2) {
+  font-size: 6em;
+  font-weight: 600;
+  margin-top: 15px;
+  color: var(--danger2-color);
+}
+
+.dh_contact_heading_section p {
+  font-size: 2em;
+  margin: 12px 0 50px;
+}
+
+.dh_branches {
+  max-width: 770px;
+  margin: 50px auto 80px;
+  padding: 0 30px;
+}
+
+.dh_branches_section_details summary {
+  display: flex;
+  list-style: none;
+  font-weight: 700;
+  padding: 10px 16px;
+  color: var(--danger2-color);
+  background-color: var(--primary1-color);
+}
+
+.dh_branches_section_details summary p {
+  font-size: 1.8rem;
+  padding: 5px 0;
+}
+
+.dh_branches_section_details div:nth-child(2) {
+  padding: 16px 17px;
+}
+
+.dh_branches_section_details div:nth-child(2) p {
+  font-size: 1.6rem;
+  padding-bottom: 15px;
+}
+
+.dh_branches_section_details[open] .dh_addition_sign {
+  display: none;
+}
+
+.dh_addition_sign {
+  font-weight: 700;
+}
+
+.dh_subtract_sign {
+  display: none;
+}
+
+.dh_branches_section_details[open] .dh_subtract_sign {
+  display: block;
+  margin-right: 10px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.dh_form_section {
+  max-width: 827px;
+  padding: 0 30px;
+  margin: auto;
+}
+
+.dh_form_section_div1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dh_form_section_div1 input {
+  width: 49%;
+  padding: 9px 17px;
+  border: 2px solid var(--secondary3-color);
+  border-radius: 3px;
+  color: var(--white-color);
+  cursor: pointer;
+  background-color: var(--secondary3-color);
+}
+
+.dh_form_section_div2 textarea {
+  width: 100%;
+  height: 100px;
+  padding: 9px 17px;
+  margin: 12px 0 30px;
+  border-radius: 3px;
+  resize: none;
+  color: var(--white-color);
+  cursor: pointer;
+  background-color: var(--secondary3-color);
+}
+
+.dh_form_section_div1 input::placeholder,
+.dh_form_section_div2 textarea::placeholder {
+  color: var(--white-color);
+}
+
+.dh_form_btn {
+  display: block;
+  background-color: var(--danger2-color);
+  border-radius: 3px;
+  font-weight: 600;
+  padding: 12px 0;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.dh_form_btn a {
+  color: var(--white-color);
+  padding: 12px 20px;
+}
+
+/* <--------------- Access Luggage Handling Page ---------------> */
+
+.dh_warehouse {
+  display: flex;
+  max-width: 1200px;
+  margin: 70px auto 0;
+  padding: 0 30px;
+  color: var(--white-color);
+  position: relative;
+  justify-content: space-evenly;
+}
+
+.dh_luggage_content1,
+.dh_luggage_content2,
+.dh_break_bulk,
+.dh_warehouse_shopping,
+.dh_ship,
+.dh_international_forwarder,
+.dh_air_freight,
+.dh_delivery,
+.dh_tech_illustration,
+.dh_sea_form {
+  max-width: 1200px;
+  font-size: 13px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.dh_luggage_content1 img,
+.dh_break_bulk img,
+.dh_warehouse_shopping img,
+.dh_ship img,
+.dh_international_forwarder img,
+.dh_air_freight img,
+.dh_delivery img,
+.dh_tech_illustration_content1 img {
+  max-width: 100%;
+  border-radius: 3px;
+  margin: 80px 0 10px;
+}
+
+.dh_luggage_content1 p,
+.dh_luggage_content2 P,
+.dh_break_bulk p,
+.dh_warehouse_shopping p,
+.dh_ship p,
+.dh_international_forwarder p,
+.dh_air_freight p,
+.dh_delivery p,
+.dh_tech_illustration_content1 p,
+.dh_tech_illustration_content2 p {
+  font-size: 1.6rem;
+  line-height: 24px;
+  margin: 20px 0;
+}
+
+.dh_luggage_content2 ul {
+  margin: 20px 0 40px;
+  list-style: none;
+}
+
+.dh_luggage_content2 li {
+  font-size: 1.6rem;
+  line-height: 24px;
+  display: flex;
+  margin-bottom: 4px;
+}
+
+.dh_luggage_content2 h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.dh_luggage_content2_part1 {
+  margin: 45px 0 0 0;
+}
+
+.dh_warehouse_box {
+  position: relative;
+  width: 100%;
+  padding: 48px 57px 58px;
+  opacity: 0.9;
+  background-color: var(--secondary2-color);
+  font-size: 10px;
+}
+
+.dh_warehouse_box_text h1 {
+  font-size: 3.6em;
+  font-weight: 600;
+}
+
+.dh_warehouse_box_text h1:nth-child(2) {
+  font-size: 3em;
+  margin: 15px 0;
+}
+
+.dh_warehouse_box_text p {
+  font-size: 1.6em;
+  padding-right: 131px;
+  margin: 17px 0 0;
+}
+
+.dh_warehouse_box_text p:nth-child(4) {
+  color: var(--danger2-color);
+  font-size: 1.4rem;
+  margin: 32px 0 0;
+}
+
+.dh_warehouse_box_text p:nth-child(4) a {
+  color: var(--danger1-color);
+}
+
+.dh_cart {
+  position: absolute;
+  height: 206px;
+  right: -44px;
+  top: 38px;
+}
+
+.dh_estimate_form,
+.dh_rate_calculator_form {
+  max-width: 1200px;
+  margin: 70px auto;
+  padding: 0 30px;
+  font-size: 10px;
+}
+
+.dh_estimate_form h1:nth-child(1),
+.dh_form_section h1:nth-child(1),
+.dh_rate_calculator_form h1:nth-child(1) {
+  color: var(--primary2-color);
+}
+
+.dh_estimate_form h1:nth-child(2),
+.dh_rate_calculator_form h1:nth-child(2) {
+  font-size: 6em;
+  font-weight: 600;
+  margin: 10px 0 20px;
+}
+
+.dh_estimate_form_div1 select,
+.dh_rate_calculator_form_div1 select,
+.dh_rate_calculator_form_div1 input {
+  width: 100%;
+  margin: 7px 0;
+  padding: 14px 19px;
+  border-radius: 3px;
+  appearance: none;
+  border: 1px solid var(--secondary3-color);
+  background-color: var(--secondary3-color);
+  color: var(--white-color);
+  font-size: 1.4em;
+}
+
+.dh_estimate_form_div2 {
+  display: flex;
+  align-items: center;
+}
+
+.dh_estimate_form_div2 button,
+.dh_rate_calculator_form_div1 button {
+  background: none;
+  border: none;
+}
+
+.dh_estimate_form_div2 button a,
+.dh_rate_calculator_form_div1 button a {
+  display: flex;
+  align-items: center;
+  background-color: var(--danger2-color);
+  color: var(--white-color);
+  padding: 14px 19px;
+  font-weight: 600;
+  font-size: 1.4rem;
+  border-radius: 3px;
+  transition: all 0.5s;
+}
+
+.dh_estimate_form_div2 button a:hover,
+.dh_rate_calculator_form_div1 button a:hover {
+  color: var(--secondary4-color);
+}
+
+.dh_estimate_form_div2 button a img,
+.dh_rate_calculator_form_div1 button a img {
+  height: 14px;
+  margin: 0 0 0 7px;
+}
+
+.dh_estimate_form_div2 input {
+  width: 33%;
+  margin: 7px 17.5px 7px 0;
+  padding: 14px 19px;
+  border-radius: 3px;
+  border: 1px solid var(--secondary3-color);
+  background-color: var(--secondary3-color);
+  color: var(--white-color);
+  font-size: 1.4em;
+}
+
+.dh_estimate_form_div2 input:nth-child(1) {
+  padding: 13px 19px;
+}
+
+.dh_estimate_form_div2 input::placeholder,
+.dh_rate_calculator_form_div1 input::placeholder {
+  color: var(--white-color);
+}
+
+/* <--------------- Break BUlk Page ---------------> */
+
+.dh_break_bulk img {
+  width: 100%;
+}
+
+/* <--------------- Project Handling and Import via Courier Page ---------------> */
+
+.dh_tech_illustration_content2 h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin: 40px 0 40px 0;
+}
+
+.dh_tech_illustration_content3 {
+  background-color: var(--danger2-color);
+  color: var(--white-color);
+  padding: 35px;
+}
+
+.dh_tech_illustration_content3 div {
+  display: flex;
+}
+
+.dh_tech_illustration_content3 div p:nth-child(1) {
+  font-size: 42px;
+}
+
+.dh_tech_illustration_content3 div p:nth-child(2) {
+  font-size: 2rem;
+  line-height: 28px;
+  margin: 8px 30px 20px;
+}
+
+.dh_tech_illustration_content3 h2 {
+  font-size: 1.4rem;
+  margin: 0 56px;
+}
+
+/* <--------------- By Sea Page ---------------> */
+
+.dh_form_section h1:nth-child(2) {
+  margin: 35px 0 20px 0;
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.dh_sea_textarea textarea {
+  margin: 0;
+}
+
+.dh_sea_checkbox {
+  margin: 10px;
+  font-size: 1.6rem;
+}
+
+/* <--------------- Privacy Policy Page ---------------> */
+
+.dh_policy_data {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 30px;
+}
+
+.dh_policy_content1 {
+  width: 65%;
+}
+
+.dh_policy_content2 {
+  border: 1px solid;
+  width: 30%;
+  padding: 41px 48px;
+  height: fit-content;
+  background-color: var(--secondary2-color);
+  border-radius: 3px;
+}
+
+.dh_policy_calender_div h3 {
+  font-size: 2.6em;
+  font-weight: 600;
+  margin: 0 0 23px 0;
+  color: var(--white-color);
+}
+
+.dh_policy_calender_div1 p {
+  font-size: 13px;
+  margin: 0 0 15px 20px;
+}
+
+.dh_policy_calender_div2 h3:nth-child(1),
+.dh_policy_calender_div3 h3:nth-child(1) {
+  color: var(--secondary1-color);
+  word-spacing: 4px;
+}
+
+.dh_policy_calender_part2_div {
+  display: none;
+}
+
+.dh_policy_calender_div input {
+  background-color: var(--secondary3-color);
+  width: 100%;
+  padding: 10.5px 42px 8.5px 19.6px;
+  margin: 0 0 20px 0;
+  color: var(--white-color);
+  border: none;
+  border-radius: 3px;
+}
+
+.dh_policy_calender_div input::placeholder {
+  color: var(--white-color);
+}
+
+.dh_comapany_informations {
+  padding: 65px 15px;
+  margin: 0 0 50px 0;
+  background-color: var(--primary1-color);
+  font-size: 10px;
+}
+
+.dh_comapany_informations_main_heading {
+  font-size: 2.6em;
+  font-weight: 600;
+}
+
+.dh_comapany_informations_boxes_sub_content {
+  margin: 35px 0 0 0;
+}
+
+.dh_comapany_informations p,
+.dh_comapany_informations_boxes_sub_content ul {
+  margin: 17px 0 0 0;
+  font-size: 1.6em;
+  line-height: 24px;
+}
+
+.dh_comapany_informations_boxes_sub_content ul {
+  margin: 17px 0 0 15px;
+}
+
+.dh_comapany_informations_boxes_sub_content ul li {
+  margin: 5px 0;
+}
+
+.dh_access_data_ul {
+  margin: 17px 0 0 0;
+}
+
+.dh_comapany_informations_boxes_sub_content h4 {
+  font-size: 1.8em;
+  font-weight: 400;
+}
+
+.dh_comapany_informations_boxes_sub_content h5 {
+  font-size: 1.6em;
+  font-weight: 700;
+  margin: 15px 0 0 0;
+}
+
+.dh_comapany_informations p a {
+  font-size: 1.6rem;
+  color: var(--danger2-color);
+}
+
+/* <--------------- Rate Calculator Page ---------------> */
+
+.dh_rate_calculator_form label {
+  font-size: 1.6em;
+}
+
+.dh_rate_calculator_form_div1 select,
+.dh_rate_calculator_form_div1 input {
+  margin: 7px 0 15px 0;
+}
+
+/* Media Query */
+
+@media only screen and (max-width: 600px) {
+  #dh_intro_line {
+    flex-direction: column;
+    height: fit-content;
+    word-break: break-all;
+    padding: 0;
+    width: 80%;
+  }
+
+  .dh_header_div1 {
+    flex-direction: column;
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  .dh_header_div2 {
+    width: 100%;
+    margin: 5px 0 20px 0;
+  }
+
+  .dh_header_div1 div:nth-child(1) {
+    margin: 0 0 5px 0;
+  }
+
+  #dh_news {
+    margin: 23px auto;
+    padding: 0 23px;
+  }
+
+  #dh_navbar {
+    padding: 0;
+  }
+
+  #dh_navbar ul {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    top: 0;
+    text-align: center;
+    z-index: 1;
+    height: 500px;
+  }
+
+  #dh_nav_tracking {
+    margin-top: 10px;
+  }
+
+  #dh_navbar ul li {
+    padding: 9px 0;
+  }
+
+  #dh_nav_tracking a {
+    margin: 0;
+  }
+
+  .dh_navbar_hamburger {
+    display: flex;
+    justify-content: end;
+    width: 530px;
+    margin: 0 auto;
+    padding: 0 30px;
+  }
+
+  .dh_navbar_hamburger img {
+    display: block;
+  }
+
+  .dh_header_logo img {
+    height: 35px;
+  }
+
+  .dh_page_banner {
+    height: 143px;
+  }
+
+  .dh_page_banner h1 {
+    font-size: 2.379em;
+  }
+
+  .dh_main_section_content {
+    max-width: 400px;
+    padding: 130px 45px;
+  }
+
+  #dh_main_section h1 {
+    font-size: 2.8em;
+  }
+
+  #dh_main_section p {
+    font-size: 1.95em;
+  }
+
+  .dh_subsection1_mainheading {
+    flex-direction: column;
+  }
+
+  .dh_subsection1_mainheading h1,
+  .dh_service_container1_mainheading h1,
+  #dh_subsection4 h1,
+  .dh_subsection5_mainheading h1,
+  .dh_cards_content h1,
+  .dh_contact_heading_section h1:nth-child(2) {
+    font-size: 3.38em;
+  }
+
+  .dh_subsection3_container1_content1 h1 {
+    font-size: 3.38rem;
+  }
+
+  #dh_subsection1_mainheader p,
+  #dh_service_container1_mainheader p,
+  #dh_subsection4 p:nth-child(4),
+  .dh_textwriter_name,
+  #dh_subsection5_mainheader p,
+  .dh_cards_content p,
+  .dh_contact_heading_section p {
+    font-size: 1.625em;
+  }
+
+  #dh_service_container1_mainheader p {
+    margin: 12px 0 60px;
+  }
+
+  .dh_subsection1_container_content h2 a,
+  .dh_service_container2_card h2 a,
+  .dh_cards_box h2 a {
+    font-size: 2.112em;
+  }
+
+  .dh_subsection1_container_content p,
+  .dh_service_container2_card p {
+    font-size: 1.3em;
+  }
+
+  .dh_services_btn {
+    font-size: 1.2rem;
+  }
+
+  .dh_subsection1,
+  .dh_service_container2_section {
+    max-width: 400px;
+    padding: 0 30px;
+  }
+
+  .dh_subsection1_box,
+  .dh_service_container2_box {
+    width: auto;
+    font-size: 60px;
+  }
+
+  .dh_subsection1_container,
+  .dh_service_container2_card {
+    width: auto;
+  }
+
+  .dh_home_container4::before {
+    height: 900px;
+  }
+
+  #dh_subsection2 {
+    height: 900px;
+  }
+
+  .dh_subsection3_container1_content2 p:nth-child(1),
+  .dh_subsection3_container1_content2 p:nth-child(2),
+  .dh_subsection3_container1_content2 p:nth-child(3) {
+    font-size: 1.625rem;
+  }
+
+  .dh_subsection2_content1 h1 {
+    font-size: 3.38em;
+  }
+
+  .dh_subsection2_content2 {
+    flex-direction: column;
+  }
+
+  .dh_subsection2_content1 p {
+    margin: 0;
+    font-size: 1.625em;
+  }
+
+  .dh_subsection2_content2 span {
+    margin: 23px 0;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(1) {
+    font-size: 4.0625em;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(2) {
+    font-size: 2.1125em;
+  }
+
+  #dh_subsection3 {
+    flex-direction: column;
+    max-width: 550px;
+    padding: 50px;
+  }
+
+  .dh_subsection3_container1 {
+    width: 100%;
+  }
+
+  .dh_subsection3_container2 {
+    margin: 75px 0 0 0;
+  }
+
+  .dh_subsection3_container2 ul {
+    font-size: 1.3rem;
+  }
+
+  .dh_subsection3_container1_content1 {
+    flex-wrap: wrap;
+  }
+
+  .dh_home_container6::before {
+    height: 630px;
+  }
+
+  #dh_subsection4 {
+    height: 650px;
+  }
+
+  .dh_subsection4_content {
+    max-width: 400px;
+  }
+
+  #dh_subsection4 p:nth-child(4) {
+    margin-bottom: 125px;
+  }
+
+  #dh_subsection4 p:nth-child(3) {
+    font-size: 40px;
+  }
+
+  .dh_subsection5_mainheading {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #dh_subsection5_mainheader p {
+    margin: 12px 0 60px;
+  }
+
+  #dh_subsection6 {
+    max-width: 360px;
+    grid-template-columns: none;
+  }
+
+  .dh_subsection6_container1,
+  .dh_subsection6_container2,
+  .dh_subsection6_container3 {
+    margin-bottom: 35px;
+  }
+
+  #dh_subsection7 {
+    flex-direction: column;
+    justify-content: unset;
+    max-width: 80%;
+  }
+
+  .dh_working_section {
+    width: 100%;
+    height: 220px;
+  }
+
+  .dh_working_section_text h5,
+  .dh_working_section_text div span {
+    font-size: 1.4em;
+  }
+
+  .dh_working_section h1,
+  .dh_subscribe_section h1 {
+    font-size: 2.6em;
+  }
+
+  .dh_working_section_text div:nth-child(3) span {
+    padding: 0 42px 0 0;
+  }
+
+  .dh_watch {
+    height: 110px;
+    right: -32px;
+    top: 94px;
+  }
+
+  .dh_subscribe_section_checkBox {
+    font-size: 1.3em;
+  }
+
+  .dh_subscribe_section
+    img:nth-child(1)
+    .dh_subscribe_section_background_color {
+    height: 290px;
+  }
+
+  .dh_subscribe_section_text {
+    width: 60%;
+  }
+
+  .dh_subscribe_section_heading {
+    flex-direction: column;
+  }
+
+  .dh_subscribe_section_input input {
+    width: 95%;
+    padding: 9px 9px;
+    font-size: 1.2rem;
+  }
+
+  .dh_subscribe_section img:nth-child(1) {
+    height: 350px;
+  }
+
+  .dh_subscribe_section_background_color {
+    height: 350px;
+  }
+
+  .dh_subscribe_btn a {
+    padding: 11px 20px;
+    font-size: 1.2rem;
+  }
+
+  .dh_subscribe_section img:nth-child(1),
+  .dh_subscribe_section_background_color {
+    height: 290px;
+  }
+
+  .dh_working_section img:nth-child(1),
+  .dh_working_section_background_color {
+    height: 220px;
+  }
+
+  .dh_working_section_text,
+  .dh_subscribe_section_text {
+    padding: 26px 26px 28px 26px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .dh_subscribe_section {
+    width: 100%;
+    height: 290px;
+  }
+
+  .dh_arrow_btn a {
+    right: 13px;
+    bottom: 13px;
+  }
+
+  .dh_whatsapp_btn a {
+    left: 13px;
+    bottom: 13px;
+  }
+
+  #dh_footer_section {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 70px 30px 110px 30px;
+  }
+
+  #dh_footer_section h1 {
+    font-size: 1.6em;
+  }
+
+  .dh_footer_section_box1_content1,
+  .dh_footer_section_box2 ul,
+  .dh_footer_section_box_content_text,
+  .dh_footer_section_box_content_heading {
+    font-size: 1.4rem;
+  }
+
+  .dh_footer_section_box1,
+  .dh_footer_section_box2,
+  .dh_footer_section_box3,
+  .dh_footer_section_box4 {
+    margin-bottom: 50px;
+  }
+
+  .dh_footer_section_box1_content1 {
+    padding: 60px 0 60px 0;
+    line-height: 19.5px;
+  }
+
+  .dh_footer_section_box4 {
+    margin-bottom: 0;
+  }
+
+  #dh_bottom_section {
+    flex-direction: column;
+    padding: 20px 30px;
+  }
+
+  .dh_bottom_section_content2 ul {
+    justify-content: flex-end;
+    margin-top: 15px;
+    font-size: 13px;
+  }
+
+  /* Service page */
+
+  #dh_service_container1_mainheader {
+    max-width: 565px;
+  }
+
+  /* Tracking page */
+
+  .dh_tracker_container h1 {
+    font-size: 2.2em;
+  }
+
+  .dh_tracker_container input {
+    width: 157px;
+    padding: 11px 15px;
+    font-size: 1.2em;
+  }
+
+  .btn-primary {
+    font-size: 1.2rem;
+  }
+
+  .dh_tracker_container button a {
+    padding: 11px 17px;
+  }
+
+  .dh_tracking_details_container {
+    flex-direction: column;
+  }
+
+  .dh_tracking_details_container1_content4 {
+    flex-direction: column;
+    margin: 0;
+  }
+
+  .dh_tracking_details_container1_content4 div {
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .dh_tracking_details_container1,
+  .dh_tracking_details_container2 {
+    width: 100%;
+  }
+
+  .dh_tracking_details_container1_content2_part1_section1
+    div:nth-child(2)
+    p:nth-child(1) {
+    font-size: 9px;
+  }
+
+  .dh_tracking_details_container1_content2_part1_section1
+    div:nth-child(2)
+    p:nth-child(2) {
+    font-size: 15px;
+  }
+
+  .dh_tracking_details_container1_content2_part2 p:nth-child(1) {
+    font-size: 35px;
+  }
+
+  .dh_tracking_details_container1_content2_part2 p:nth-child(2) {
+    margin: 23px 0 0 2px;
+    font-size: 12px;
+  }
+
+  .dh_tracking_details_container1_content2_part3 p:nth-child(1) {
+    font-size: 11px;
+    margin: 5px 0;
+  }
+
+  .dh_tracking_details_container1_content2_part3_shipment_status
+    div:nth-child(1)
+    img {
+    width: 28px;
+  }
+
+  .dh_tracking_details_container1_content2_part3_shipment_status p {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .dh_tracking_details_container1_content3,
+  .dh_tracking_details_container1_content4 p {
+    text-align: center;
+    font-size: 15px;
+    justify-content: center;
+  }
+
+  .dh_tracking_details_container1_content5 p {
+    text-align: center;
+  }
+
+  .dh_tracking_details_container1_content5_contact {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .dh_tracking_details_container1_content5_contact div {
+    margin-right: 0;
+  }
+
+  .dh_tracking_details_container2_part1_section1 p:nth-child(1) {
+    font-size: 11px;
+  }
+
+  .dh_tracking_details_container2_part1_section1 p:nth-child(2) {
+    font-size: 18px;
+  }
+
+  .dh_tracking_details_container2_part2_locations_status {
+    font-size: 13px;
+  }
+
+  .dh_tracking_details_container2_part2_locations_area p {
+    font-size: 10px;
+  }
+
+  /* .dh_tracking_detail_content p{
+    width: 100px;
+  }
+  
+  .dh_tracking_detail_content h1{
+    font-size: 17px;
+  }
+  
+  .dh_tracking_detail_content p:nth-child(1){
+    font-size: 15px;
+    font-weight: 600;
+  }
+  
+  .dh_tracking_detail_content p:nth-child(2){
+    font-size: 10px;
+  }
+  
+  .dh_tracking_detail_content p:nth-child(3){
+    font-size: 8px;
+  } */
+
+  /* About page */
+
+  #dh_about_container {
+    margin: 65px auto 50px;
+  }
+
+  .dh_about_container_content1 {
+    font-size: 24px;
+  }
+
+  .dh_about_container_content2 p:nth-child(1),
+  .dh_about_container_content2 p:nth-child(2),
+  .dh_about_container_content2 p:nth-child(3) {
+    font-size: 13px;
+  }
+
+  .dh_percentages {
+    max-width: 500px;
+  }
+
+  .dh_percentage_text h5 {
+    font-size: 1.1375em;
+  }
+
+  .dh_first_two_percentages,
+  .dh_last_two_percentages {
+    flex-direction: column;
+  }
+
+  .dh_first_two_percentages .dh_percentage_box:nth-child(1),
+  .dh_last_two_percentages .dh_percentage_box:nth-child(1),
+  .dh_first_two_percentages .dh_percentage_box:nth-child(2),
+  .dh_last_two_percentages .dh_percentage_box:nth-child(2) {
+    margin: 0 0 10px 0;
+  }
+
+  .dh_percentage_box {
+    width: 100%;
+  }
+
+  .dh_percentage_text h5 {
+    font-size: 11px;
+  }
+
+  .dh_cards {
+    padding: 0 30px 80px;
+    grid-gap: 0rem;
+  }
+
+  .dh_cards_content {
+    max-width: 320px;
+    padding: 50px 21px;
+  }
+
+  .dh_cards_content h1 {
+    font-size: 40px;
+  }
+
+  .dh_cards_section {
+    max-width: 470px;
+  }
+
+  .dh_cards_box_content1 {
+    height: 100%;
+    width: auto;
+  }
+
+  .dh_cards_box_content1 img {
+    max-height: 313px;
+    min-height: 197px;
+  }
+
+  .dh_cards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .dh_cards_box p {
+    font-size: 1.1375em;
+  }
+
+  /* Faqs  */
+
+  .dh_details_section_heading {
+    text-align: center;
+    flex-direction: column;
+    font-size: 10px;
+  }
+
+  .dh_customer_faqs_service_section {
+    margin-top: 30px;
+  }
+
+  .dh_customer_faqs_service_section_details summary p,
+  .dh_customer_faqs_service_section_details p:nth-child(2) {
+    font-size: 1.3rem;
+  }
+
+  /* Conatct Us */
+
+  .dh_information_boxes {
+    flex-direction: column;
+    justify-content: unset;
+    height: auto;
+    padding: 0;
+    max-width: 80%;
+  }
+
+  .dh_information_box {
+    width: 100%;
+    height: fit-content;
+    margin: 15px 0;
+  }
+
+  .dh_information_box_text {
+    padding: 35px 85px 22px 29px;
+  }
+
+  .dh_information_box_text h1 {
+    font-size: 1.8em;
+  }
+
+  .dh_information_box_text div span,
+  .dh_information_box_text div span a,
+  .dh_information_box_text h5 {
+    font-size: 1.4rem;
+    line-height: 24px;
+  }
+
+  .dh_branches {
+    margin: 35px auto 80px;
+  }
+
+  .dh_information_box_bottom_img {
+    height: 112px;
+    right: -31px;
+    top: unset;
+    bottom: 20px;
+  }
+
+  .dh_contact_heading_section h1:nth-child(1) {
+    font-size: 2.8rem;
+  }
+
+  .dh_information_box_text div:nth-child(3) {
+    margin: 0;
+    padding: 0;
+  }
+
+  .dh_branches_section_details summary p {
+    font-size: 15px;
+    padding: 7px 0;
+  }
+
+  .dh_contact_heading_section p {
+    margin: 12px 18px 50px;
+  }
+
+  .dh_form_section_div1 input,
+  .dh_form_section_div2 textarea {
+    font-size: 12px;
+  }
+
+  .dh_form_section_div1 {
+    flex-direction: column;
+  }
+
+  .dh_form_section_div1 input {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .dh_form_section_div2 textarea {
+    margin: 0 0 30px;
+  }
+
+  .dh_form_btn {
+    font-size: 12px;
+  }
+
+  /* Access Luggage Handling */
+
+  .dh_luggage_content1 img,
+  .dh_warehouse_shopping img,
+  .dh_ship img,
+  .dh_international_forwarder img,
+  .dh_air_freight img,
+  .dh_delivery img,
+  .dh_tech_illustration_content1 img {
+    width: 100%;
+  }
+
+  .dh_luggage_content1 p,
+  .dh_luggage_content2 P,
+  .dh_break_bulk p,
+  .dh_warehouse_shopping p,
+  .dh_ship p,
+  .dh_international_forwarder p,
+  .dh_air_freight p,
+  .dh_delivery p,
+  .dh_tech_illustration_content1 p,
+  .dh_tech_illustration_content2 p,
+  .dh_luggage_content2 li {
+    font-size: 1.3rem;
+    line-height: 19.5px;
+  }
+
+  .dh_luggage_content2 h3 {
+    font-size: 1.3rem;
+  }
+
+  .dh_cart {
+    height: 115px;
+    top: unset;
+    right: -36px;
+    bottom: 28px;
+  }
+
+  .dh_estimate_form_div2 {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .dh_estimate_form_div2 input {
+    width: 48%;
+    margin-right: 0;
+    font-size: 1.2em;
+    padding: 8px 16px;
+  }
+
+  .dh_estimate_form_div2 input:nth-child(1) {
+    padding: 6.8px 16px;
+  }
+
+  .dh_estimate_form_div2 button,
+  .dh_rate_calculator_form_div1 button {
+    margin: 8px 0 0 0;
+  }
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_form_section h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 26px;
+  }
+
+  .dh_warehouse_box {
+    padding: 26px 26px 28px;
+  }
+
+  .dh_warehouse_box_text h1 {
+    font-size: 2.925em;
+  }
+
+  .dh_warehouse_box_text p {
+    font-size: 1.4em;
+    padding-right: 58px;
+    margin: 7px 0 12px;
+  }
+
+  .dh_warehouse_box_text p:nth-child(4) {
+    font-size: 1.2rem;
+  }
+
+  /* By Sea */
+
+  .dh_form_section h1:nth-child(2) {
+    font-size: 2.8rem;
+  }
+
+  /* Project Handling */
+
+  .dh_tech_illustration_content3 {
+    padding: 30px 20px;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(1) {
+    font-size: 3.5rem;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(2) {
+    font-size: 1.4rem;
+    margin: 8px 10px;
+  }
+
+  .dh_tech_illustration_content3 h2 {
+    font-size: 1.2rem;
+    margin: 5px 32px;
+  }
+
+  .dh_tech_illustration_content2 h1 {
+    font-size: 1.6rem;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(2) {
+    font-size: 1.6rem;
+  }
+
+  /* By sea */
+
+  .dh_sea_textarea textarea {
+    margin: 0;
+  }
+
+  .dh_sea_checkbox {
+    margin: 10px 0 20px 0;
+  }
+
+  .dh_sea_checkbox {
+    font-size: 1.3rem;
+  }
+
+  /* Privacy Policy */
+
+  .dh_policy_data {
+    flex-direction: column;
+  }
+
+  .dh_policy_content1,
+  .dh_policy_content2 {
+    width: 100%;
+  }
+
+  .dh_comapany_informations_main_heading,
+  .dh_policy_calender_div h3 {
+    font-size: 1.5em;
+  }
+
+  .dh_comapany_informations p,
+  .dh_comapany_informations_boxes_sub_content ul {
+    font-size: 1.3em;
+    line-height: 19.5px;
+  }
+
+  .dh_comapany_informations p a {
+    font-size: 1.3rem;
+    line-height: 19.5px;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h4 {
+    font-size: 1.3em;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h5 {
+    font-size: 1.3em;
+  }
+
+  /* Rate Calculator */
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 2 0.4em;
+  }
+
+  .dh_rate_calculator_form label {
+    font-size: 1.3em;
+  }
+
+  .dh_estimate_form_div2 button a,
+  .dh_rate_calculator_form_div1 button a {
+    font-size: 1.2rem;
+    padding: 8px 16px;
+  }
+
+  .dh_estimate_form_div1 select,
+  .dh_rate_calculator_form_div1 select,
+  .dh_rate_calculator_form_div1 input {
+    font-size: 1.2em;
+    padding: 8px 16px;
+  }
+}
+
+@media only screen and (min-width: 601px) and (max-width: 900px) {
+  #dh_intro_line {
+    flex-direction: column;
+    height: fit-content;
+    word-break: break-all;
+    max-width: 550px;
+    padding: 0px 70px;
+  }
+
+  .dh_page_banner h1 {
+    font-size: 3.1em;
+  }
+
+  .dh_header_div1 {
+    margin-top: 8px;
+  }
+
+  .dh_header_div2 {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .dh_header_div1 div:nth-child(1) {
+    margin: 0 40px 5px 0;
+  }
+
+  #dh_navbar {
+    margin: 25px auto 25px auto;
+    padding: 0;
+  }
+
+  #dh_navbar ul {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    top: 0;
+    text-align: center;
+    z-index: 1;
+    height: 500px;
+  }
+
+  #dh_nav_tracking {
+    margin-top: 10px;
+  }
+
+  #dh_navbar ul li {
+    padding: 9px 0;
+  }
+
+  #dh_nav_tracking a {
+    margin: 0;
+    font-size: 17px;
+  }
+
+  .dh_navbar_hamburger {
+    display: flex;
+    justify-content: end;
+    width: 420px;
+    margin: 0 auto;
+  }
+
+  .dh_navbar_hamburger img {
+    display: block;
+  }
+
+  .dh_main_section_content {
+    max-width: 720px;
+    padding: 160px 45px;
+  }
+
+  #dh_main_section h1 {
+    font-size: 2.8em;
+  }
+
+  #dh_main_section p {
+    font-size: 1.95em;
+  }
+
+  .dh_subsection1_mainheading h1,
+  .dh_service_container1_mainheading h1,
+  #dh_subsection4 h1,
+  .dh_subsection5_mainheading h1,
+  .dh_cards_content h1,
+  .dh_contact_heading_section h1:nth-child(2) {
+    font-size: 4.42em;
+  }
+
+  .dh_subsection3_container1_content1 h1 {
+    font-size: 4.42rem;
+  }
+
+  #dh_subsection1_mainheader p,
+  #dh_service_container1_mainheader p,
+  #dh_subsection4 p:nth-child(4),
+  .dh_textwriter_name,
+  #dh_subsection5_mainheader p,
+  .dh_cards_content p,
+  .dh_contact_heading_section p {
+    font-size: 1.625em;
+  }
+
+  .dh_cards_content p {
+    padding: 0 60px;
+  }
+
+  #dh_service_container1_mainheader p {
+    margin: 12px 0 60px;
+  }
+
+  .dh_subsection1_container_content h2 a,
+  .dh_service_container2_card h2 a,
+  .dh_cards_box h2 a {
+    font-size: 2.112em;
+  }
+
+  .dh_subsection1_container_content p,
+  .dh_service_container2_card p {
+    font-size: 1.3em;
+  }
+
+  .dh_services_btn {
+    font-size: 1.2rem;
+  }
+
+  .dh_subsection1,
+  .dh_service_container2_section {
+    max-width: 550px;
+  }
+
+  .dh_subsection1_box,
+  .dh_service_container2_box {
+    width: 460px;
+    font-size: 80px;
+  }
+
+  .dh_subsection1_container,
+  .dh_service_container2_card {
+    width: 460px;
+  }
+
+  #dh_subsection2,
+  .dh_home_container4 {
+    height: 782px;
+  }
+
+  .dh_subsection2_content {
+    max-width: 490px;
+  }
+
+  .dh_subsection2_content1 h1 {
+    font-size: 4.42em;
+    margin-bottom: 10px;
+  }
+
+  .dh_subsection2_content1 h2 {
+    margin: 45px 0 15px 0;
+  }
+
+  .dh_subsection2_content1 p {
+    font-size: 1.625em;
+    margin: 0 20px 65px 20px;
+  }
+
+  .dh_subsection2_content2 {
+    flex-direction: column;
+  }
+
+  .dh_subsection2_content2 span {
+    padding-bottom: 25px;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(1) {
+    font-size: 4.0625em;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(2) {
+    font-size: 2.1125em;
+  }
+
+  #dh_subsection3 {
+    flex-direction: column;
+    max-width: 550px;
+  }
+
+  .dh_subsection3_container1 {
+    width: 100%;
+  }
+
+  .dh_subsection3_container2 {
+    margin: 75px 0 0 0;
+  }
+
+  .dh_subsection3_container1_content2 p:nth-child(1),
+  .dh_subsection3_container1_content2 p:nth-child(2),
+  .dh_subsection3_container1_content2 p:nth-child(3) {
+    font-size: 1.625rem;
+  }
+
+  .dh_subsection3_container2 ul {
+    font-size: 1.3rem;
+  }
+
+  .dh_subsection4 {
+    max-width: 550px;
+  }
+
+  .dh_subsection4_content {
+    max-width: 500px;
+  }
+
+  #dh_subsection4 h1 {
+    line-height: 1;
+  }
+
+  #dh_subsection4 p:nth-child(4) {
+    margin-bottom: 105px;
+  }
+
+  #dh_subsection4 p:nth-child(3) {
+    font-size: 50px;
+  }
+
+  .dh_subsection5_mainheading {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #dh_subsection5_mainheader {
+    max-width: 445px;
+  }
+
+  #dh_subsection5_mainheader p {
+    margin: 12px 0 60px;
+  }
+
+  .dh_home_container6::before {
+    height: 560px;
+  }
+
+  #dh_subsection4 {
+    height: 600px;
+  }
+
+  #dh_subsection6 {
+    max-width: 360px;
+    grid-template-columns: none;
+  }
+
+  .dh_subsection6_container1,
+  .dh_subsection6_container2,
+  .dh_subsection6_container3 {
+    margin-bottom: 35px;
+  }
+
+  #dh_subsection7 {
+    flex-direction: column;
+    justify-content: unset;
+    max-width: 500px;
+  }
+
+  .dh_working_section {
+    width: 100%;
+    height: 260px;
+  }
+
+  .dh_working_section_text h5,
+  .dh_working_section_text div span {
+    font-size: 1.4em;
+  }
+
+  .dh_working_section h1,
+  .dh_subscribe_section h1 {
+    font-size: 2.8em;
+  }
+
+  .dh_subscribe_section
+    img:nth-child(1)
+    .dh_subscribe_section_background_color {
+    height: 290px;
+  }
+
+  .dh_subscribe_section_text {
+    width: 83%;
+  }
+
+  .dh_subscribe_section_input input {
+    width: 50%;
+  }
+
+  .dh_subscribe_section_checkBox {
+    font-size: 1.3em;
+  }
+
+  .dh_subscribe_section img:nth-child(1),
+  .dh_subscribe_section_background_color,
+  .dh_working_section img:nth-child(1),
+  .dh_working_section_background_color {
+    height: 260px;
+  }
+
+  .dh_working_section_text,
+  .dh_subscribe_section_text {
+    padding: 45px 0 0 50px;
+  }
+
+  .dh_watch {
+    height: 170px;
+    right: -50px;
+    top: 70px;
+  }
+
+  .dh_subscribe_section {
+    width: 100%;
+    height: 260px;
+  }
+
+  #dh_footer_section {
+    grid-template-columns: repeat(1, 1fr);
+    max-width: 500px;
+    padding: 70px 30px 110px 30px;
+  }
+
+  #dh_footer_section h1 {
+    font-size: 1.6em;
+  }
+
+  .dh_footer_section_box1_content1,
+  .dh_footer_section_box2 ul,
+  .dh_footer_section_box_content_text,
+  .dh_footer_section_box_content_heading {
+    font-size: 1.4rem;
+  }
+
+  .dh_footer_section_box1,
+  .dh_footer_section_box2,
+  .dh_footer_section_box3,
+  .dh_footer_section_box4 {
+    margin-bottom: 50px;
+  }
+
+  .dh_footer_section_box1_content1 {
+    padding: 60px 0 60px 0;
+    line-height: 19.5px;
+  }
+
+  .dh_footer_section_box4 {
+    margin-bottom: 0;
+  }
+
+  #dh_bottom_section {
+    flex-direction: column;
+    padding: 20px 30px;
+  }
+
+  .dh_bottom_section_content2 ul {
+    justify-content: flex-end;
+    margin-top: 15px;
+  }
+
+  /* Service page */
+
+  #dh_service_container1_mainheader {
+    max-width: 565px;
+  }
+
+  .dh_page_banner {
+    max-width: 500px;
+    height: 190px;
+  }
+
+  /* Tracking page */
+
+  .dh_tracker_container,
+  .dh_tracking_details_container {
+    max-width: 500px;
+  }
+
+  .dh_tracker_container h1 {
+    font-size: 2.4em;
+  }
+
+  .dh_tracker_container input {
+    width: 157px;
+    padding: 11px 15px;
+    font-size: 1.2em;
+  }
+
+  .btn-primary {
+    font-size: 1.2rem;
+  }
+
+  .dh_tracking_details_container {
+    flex-direction: column;
+  }
+
+  .dh_tracking_details_container1,
+  .dh_tracking_details_container2 {
+    width: 100%;
+  }
+
+  /* About Page */
+
+  .dh_cards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  #dh_about_container {
+    max-width: 500px;
+    padding: 0;
+  }
+
+  .dh_percentages {
+    max-width: 500px;
+    padding: 0;
+  }
+
+  .dh_first_two_percentages,
+  .dh_last_two_percentages {
+    flex-direction: column;
+  }
+
+  .dh_first_two_percentages .dh_percentage_box:nth-child(1),
+  .dh_last_two_percentages .dh_percentage_box:nth-child(1),
+  .dh_first_two_percentages .dh_percentage_box:nth-child(2),
+  .dh_last_two_percentages .dh_percentage_box:nth-child(2) {
+    margin: 0;
+  }
+
+  .dh_percentage_box {
+    width: 100%;
+  }
+
+  .dh_percentage_text h5 {
+    font-size: 1.1375em;
+  }
+
+  .dh_cards {
+    padding: 0 30px 80px;
+    grid-gap: 0rem;
+  }
+
+  .dh_cards_content {
+    max-width: 530px;
+  }
+
+  .dh_cards_content h1:nth-child(1) {
+    font-size: 25px;
+  }
+
+  .dh_cards_content h1 {
+    font-size: 45px;
+  }
+
+  .dh_cards_box_content1 {
+    height: 315px;
+    width: 410px;
+  }
+
+  .dh_cards_box p {
+    font-size: 1.1375em;
+  }
+
+  /* Faqs  */
+
+  .dh_details_section_heading {
+    align-items: center;
+    flex-direction: column;
+    max-width: 500px;
+  }
+
+  .dh_customer_faqs_service_section {
+    max-width: 500px;
+    margin-top: 30px;
+  }
+
+  .dh_customer_faqs_service_section_details summary p,
+  .dh_customer_faqs_service_section_details p:nth-child(2) {
+    font-size: 1.3rem;
+  }
+
+  /* Conatct Us */
+
+  .dh_information_boxes {
+    max-width: 500px;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .dh_information_box {
+    width: 440px;
+    height: 190px;
+    margin: 15px 0;
+  }
+
+  .dh_information_box_text {
+    padding: 35px 37px 22px 29px;
+  }
+
+  .dh_information_box_text h1 {
+    font-size: 1.8em;
+  }
+
+  .dh_information_box_text div span,
+  .dh_information_box_text div span a,
+  .dh_information_box_text h5 {
+    font-size: 1.4rem;
+    line-height: 24px;
+  }
+
+  .dh_information_box_text h1:nth-child(2) {
+    margin-top: 4px;
+  }
+
+  .dh_information_box_bottom_img {
+    height: 131px;
+    right: -46px;
+    top: unset;
+    bottom: 20px;
+  }
+
+  .dh_information_box_text div:nth-child(3) {
+    margin: 0 0 3px 0;
+  }
+
+  .dh_contact_heading_section h1:nth-child(1) {
+    font-size: 28px;
+  }
+
+  .dh_branches,
+  .dh_contact_heading_section {
+    max-width: 500px;
+  }
+
+  .dh_form_section {
+    max-width: 480px;
+  }
+
+  .dh_form_section_div1 input,
+  .dh_form_section_div2 textarea {
+    font-size: 12px;
+  }
+
+  .dh_form_btn {
+    font-size: 12px;
+  }
+
+  /* Access Luggage Handling */
+
+  .dh_warehouse {
+    max-width: 525px;
+  }
+
+  .dh_warehouse_box_text h1 {
+    font-size: 27px;
+  }
+
+  .dh_luggage_content1,
+  .dh_luggage_content2,
+  .dh_break_bulk,
+  .dh_warehouse_shopping,
+  .dh_ship,
+  .dh_international_forwarder,
+  .dh_air_freight,
+  .dh_delivery,
+  .dh_tech_illustration,
+  .dh_sea_form {
+    max-width: 500px;
+  }
+
+  .dh_luggage_content1 img,
+  .dh_warehouse_shopping img,
+  .dh_ship img,
+  .dh_international_forwarder img,
+  .dh_air_freight img,
+  .dh_delivery img,
+  .dh_tech_illustration_content1 img {
+    width: 100%;
+  }
+
+  .dh_cart {
+    height: 167px;
+    top: unset;
+    right: -36px;
+    bottom: 28px;
+  }
+
+  .dh_luggage_content1 p,
+  .dh_luggage_content2 P,
+  .dh_break_bulk p,
+  .dh_warehouse_shopping p,
+  .dh_ship p,
+  .dh_international_forwarder p,
+  .dh_air_freight p,
+  .dh_delivery p,
+  .dh_tech_illustration_content1 p,
+  .dh_tech_illustration_content2 p,
+  .dh_luggage_content2 li {
+    font-size: 1.3rem;
+    line-height: 19.5px;
+  }
+
+  .dh_luggage_content2 h3 {
+    font-size: 1.4rem;
+  }
+
+  .dh_estimate_form,
+  .dh_rate_calculator_form {
+    max-width: 450px;
+    padding: 0;
+  }
+
+  .dh_estimate_form_div2 {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .dh_estimate_form_div2 input {
+    width: 48%;
+    margin-right: 0;
+  }
+
+  .dh_estimate_form_div2 button,
+  .dh_rate_calculator_form_div1 button {
+    margin: 8px 0 0 0;
+  }
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 35px;
+  }
+
+  .dh_form_section h1:nth-child(2) {
+    font-size: 26px;
+  }
+
+  .dh_warehouse_box {
+    padding: 39px 46px 47px;
+  }
+
+  .dh_warehouse_box_text p:nth-child(4) {
+    font-size: 1.2rem;
+  }
+
+  .dh_warehouse_box_text h1 {
+    font-size: 2.925em;
+  }
+
+  .dh_warehouse_box_text p {
+    font-size: 1.4em;
+  }
+
+  /* By Sea */
+
+  .dh_form_section h1:nth-child(2) {
+    font-size: 2.8rem;
+  }
+
+  .dh_sea_checkbox {
+    font-size: 1.3rem;
+  }
+
+  /* Project Handling */
+
+  .dh_tech_illustration_content3 h2 {
+    margin: 5px 56px;
+  }
+
+  .dh_tech_illustration_content2 h1 {
+    font-size: 1.6rem;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(2) {
+    font-size: 1.625rem;
+  }
+
+  /* Privacy Policy */
+
+  .dh_policy_data {
+    max-width: 500px;
+    flex-direction: column;
+  }
+
+  .dh_policy_content1,
+  .dh_policy_content2 {
+    width: 100%;
+  }
+
+  .dh_comapany_informations_main_heading,
+  .dh_policy_calender_div h3 {
+    font-size: 1.6em;
+  }
+
+  .dh_comapany_informations p,
+  .dh_comapany_informations_boxes_sub_content ul {
+    font-size: 1.3em;
+    line-height: 19.5px;
+  }
+
+  .dh_comapany_informations p a {
+    font-size: 1.3rem;
+    line-height: 19.5px;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h4 {
+    font-size: 1.4em;
+  }
+
+  .dh_policy_content2 {
+    height: auto;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h5 {
+    font-size: 1.3em;
+  }
+
+  /* Rate Calculator */
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 2.6em;
+    margin: 10px 0 10px;
+  }
+
+  .dh_rate_calculator_form label {
+    font-size: 1.3em;
+  }
+
+  .dh_estimate_form_div2 button a,
+  .dh_rate_calculator_form_div1 button a {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (min-width: 901px) and (max-width: 1200px) {
+  #dh_intro_line {
+    max-width: 800px;
+  }
+
+  .dh_header_div2 {
+    width: 54.7%;
+  }
+
+  #dh_news {
+    max-width: 720px;
+    margin: 23px auto;
+    padding: 0 23px;
+  }
+
+  .dh_header_logo img {
+    height: 30px;
+  }
+
+  #dh_navbar {
+    max-width: 800px;
+  }
+
+  .dh_nav_item {
+    padding: 14px 16px;
+  }
+
+  #dh_nav_tracking a {
+    padding: 8px 16px;
+  }
+
+  #dh_main_section h1 {
+    font-size: 3.6em;
+  }
+
+  #dh_main_section p {
+    font-size: 1.95em;
+  }
+
+  .dh_page_banner {
+    height: 288px;
+    max-width: 855px;
+  }
+
+  .dh_page_banner h1 {
+    font-size: 5.2em;
+  }
+
+  .dh_subsection1_mainheading h1,
+  .dh_service_container1_mainheading h1,
+  #dh_subsection4 h1,
+  .dh_subsection5_mainheading h1,
+  .dh_cards_content h1,
+  .dh_contact_heading_section h1:nth-child(2) {
+    font-size: 4.875em;
+  }
+
+  .dh_subsection3_container1_content1 h1 {
+    font-size: 4.875rem;
+  }
+
+  #dh_subsection1_mainheader p,
+  #dh_service_container1_mainheader p,
+  #dh_subsection4 p:nth-child(4),
+  .dh_textwriter_name,
+  #dh_subsection5_mainheader p,
+  .dh_cards_content p,
+  .dh_contact_heading_section p {
+    font-size: 1.625em;
+  }
+
+  .dh_luggage_content2 h3 {
+    font-size: 1.4rem;
+  }
+
+  #dh_service_container1_mainheader p {
+    margin: 12px 29px 60px;
+  }
+
+  #dh_subsection5_mainheader p {
+    margin: 12px 0 60px;
+  }
+
+  #dh_subsection5_mainheader {
+    max-width: 750px;
+  }
+
+  .dh_subsection1_container_content h2 a,
+  .dh_service_container2_card h2 a,
+  .dh_cards_box h2 a {
+    font-size: 2.112em;
+  }
+
+  .dh_subsection1_container_content p,
+  .dh_service_container2_card p {
+    font-size: 1.3em;
+  }
+
+  .dh_subsection2_content1 p {
+    font-size: 1.625em;
+  }
+
+  .dh_subsection1,
+  .dh_service_container2_section {
+    max-width: 800px;
+  }
+
+  .dh_subsection1_box,
+  .dh_service_container2_box {
+    height: 200px;
+    width: 230px;
+    font-size: 50px;
+  }
+
+  .dh_subsection1_container,
+  .dh_service_container2_card {
+    width: 230px;
+  }
+
+  #dh_subsection2 {
+    height: 530px;
+  }
+
+  .dh_subsection2_content1 {
+    max-width: 805px;
+  }
+
+  .dh_subsection2_content1 h1 {
+    font-size: 4.875em;
+    margin-bottom: 10px;
+  }
+
+  .dh_subsection2_content1 p {
+    font-size: 1.625em;
+    margin: 0 120px 65px 120px;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(1) {
+    font-size: 4.0625em;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(2) {
+    font-size: 2.1125em;
+  }
+
+  #dh_subsection3 {
+    flex-direction: column;
+    max-width: 850px;
+  }
+
+  .dh_subsection3_container1 {
+    width: 100%;
+  }
+
+  .dh_subsection3_container1_content2 p:nth-child(1),
+  .dh_subsection3_container1_content2 p:nth-child(2),
+  .dh_subsection3_container1_content2 p:nth-child(3) {
+    font-size: 1.625rem;
+  }
+
+  .dh_subsection3_container2 {
+    margin: 75px 0 0 0;
+  }
+
+  .dh_subsection3_container2 ul {
+    font-size: 1.3rem;
+  }
+
+  .dh_container9::before {
+    height: 560px;
+  }
+
+  #dh_subsection4 {
+    height: 560px;
+  }
+
+  .dh_subsection4_content {
+    max-width: 675px;
+  }
+
+  #dh_subsection4 p:nth-child(3) {
+    font-size: 55px;
+  }
+
+  #dh_subsection6 {
+    max-width: 800px;
+  }
+
+  .dh_information_boxs {
+    flex-direction: column;
+    justify-content: unset;
+    max-width: 700px;
+    height: 558px;
+  }
+
+  #dh_subsection7 {
+    flex-direction: column;
+    justify-content: unset;
+    max-width: 700px;
+  }
+
+  .dh_working_section {
+    width: 100%;
+    height: 260px;
+  }
+
+  .dh_working_section_text h5,
+  .dh_working_section_text div span {
+    font-size: 1.4em;
+  }
+
+  .dh_working_section h1,
+  .dh_subscribe_section h1 {
+    font-size: 3em;
+  }
+
+  .dh_subscribe_section img:nth-child(1),
+  .dh_subscribe_section_background_color,
+  .dh_working_section img:nth-child(1),
+  .dh_working_section_background_color {
+    height: 260px;
+  }
+
+  .dh_working_section_text,
+  .dh_subscribe_section_text {
+    padding: 45px 0 0 50px;
+  }
+
+  .dh_watch {
+    height: 170px;
+    right: -50px;
+    top: 70px;
+  }
+
+  .dh_subscribe_section {
+    width: 100%;
+    height: 260px;
+  }
+
+  .dh_subscribe_section_checkBox {
+    font-size: 1.4em;
+  }
+
+  #dh_footer_section {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 700px;
+    padding: 70px 0 145px 0;
+  }
+
+  .dh_footer_section_box4 {
+    padding-top: 40px;
+  }
+
+  #dh_footer_section h1 {
+    font-size: 1.6em;
+  }
+
+  .dh_footer_section_box1_content1,
+  .dh_footer_section_box2 ul,
+  .dh_footer_section_box_content_text,
+  .dh_footer_section_box_content_heading {
+    font-size: 1.4rem;
+  }
+
+  #dh_footer_section .dh_footer_section_box1_content1 p {
+    line-height: 19.5px;
+  }
+
+  /* Tracking page */
+
+  .dh_tracker_container,
+  .dh_tracking_details_container {
+    padding: 0;
+    max-width: 855px;
+  }
+
+  .dh_tracker_container h1 {
+    font-size: 2.4em;
+  }
+
+  .dh_tracker_container input {
+    width: 184px;
+    padding: 11px 15px;
+    font-size: 1.2em;
+  }
+
+  .btn-primary {
+    font-size: 1.2rem;
+  }
+
+  /* About Page */
+
+  #dh_about_container {
+    max-width: 855px;
+    padding: 0;
+  }
+
+  .dh_percentages {
+    max-width: 855px;
+    padding: 0;
+  }
+
+  .dh_percentage_text h5 {
+    font-size: 1.1375em;
+  }
+
+  .dh_cards {
+    padding: 0 30px 80px;
+    grid-gap: 0rem;
+  }
+
+  .dh_cards_section {
+    max-width: 800px;
+  }
+
+  .dh_cards_box_content1 {
+    height: 157px;
+    width: 205px;
+  }
+
+  .dh_cards_box p {
+    font-size: 1.1375em;
+  }
+
+  /* FAQs */
+
+  .dh_details_section_heading {
+    align-items: center;
+    max-width: 684px;
+  }
+
+  .dh_customer_faqs_service_section {
+    max-width: 684px;
+  }
+
+  .dh_customer_faqs_service_section_details summary p,
+  .dh_customer_faqs_service_section_details p:nth-child(2) {
+    font-size: 1.3rem;
+  }
+
+  /* Conatct Us */
+
+  .dh_branches {
+    max-width: 710px;
+  }
+
+  .dh_information_boxes {
+    max-width: 855px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dh_information_box {
+    width: 39.5%;
+    height: 214px;
+    margin: 15px;
+  }
+
+  .dh_information_boxes {
+    padding: 0;
+  }
+
+  .dh_information_box_text {
+    padding: 35px 37px 22px 29px;
+  }
+
+  .dh_information_box_text h1 {
+    font-size: 2em;
+  }
+
+  .dh_information_box_text div span,
+  .dh_information_box_text div span a,
+  .dh_information_box_text h5 {
+    font-size: 1.4rem;
+    line-height: 24px;
+  }
+
+  .dh_information_box_bottom_img {
+    height: 131px;
+    top: 63px;
+  }
+
+  .dh_information_box_text h1:nth-child(2) {
+    margin-top: 0px;
+  }
+
+  /* Access Luggage Handling */
+
+  .dh_warehouse {
+    max-width: 720px;
+    padding: 0;
+  }
+
+  .dh_warehouse_box {
+    padding: 39px 46px 47px;
+  }
+
+  .dh_luggage_content1,
+  .dh_luggage_content2,
+  .dh_break_bulk,
+  .dh_warehouse_shopping,
+  .dh_ship,
+  .dh_international_forwarder,
+  .dh_air_freight,
+  .dh_delivery,
+  .dh_tech_illustration,
+  .dh_sea_form {
+    max-width: 708px;
+    padding: 0;
+  }
+
+  .dh_luggage_content1 p,
+  .dh_luggage_content2 P,
+  .dh_break_bulk p,
+  .dh_warehouse_shopping p,
+  .dh_ship p,
+  .dh_international_forwarder p,
+  .dh_air_freight p,
+  .dh_delivery p,
+  .dh_tech_illustration_content1 p,
+  .dh_tech_illustration_content2 p,
+  .dh_luggage_content2 li {
+    font-size: 1.3rem;
+    line-height: 19.5px;
+  }
+
+  .dh_estimate_form,
+  .dh_rate_calculator_form {
+    max-width: 720px;
+    padding: 0;
+  }
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 40px;
+  }
+
+  .dh_warehouse_box_text p:nth-child(4) {
+    font-size: 1.2rem;
+  }
+
+  .dh_warehouse_box_text h1 {
+    font-size: 2.925em;
+  }
+
+  .dh_warehouse_box_text p {
+    font-size: 1.4em;
+  }
+
+  .dh_cart {
+    height: 167px;
+    top: unset;
+    right: -36px;
+    bottom: 28px;
+  }
+
+  /* By Sea */
+
+  .dh_form_section h1:nth-child(2) {
+    font-size: 2.8rem;
+  }
+
+  .dh_sea_checkbox {
+    font-size: 1.4rem;
+  }
+
+  /* International Freight Forwarder */
+
+  .dh_international_forwarder img {
+    width: 100%;
+  }
+
+  /* Project Handling */
+
+  .dh_tech_illustration_content3 h2 {
+    margin: 5px 56px;
+  }
+
+  .dh_tech_illustration_content2 h1 {
+    font-size: 1.6rem;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(2) {
+    font-size: 1.625rem;
+  }
+
+  /* Privacy Policy */
+
+  .dh_policy_data {
+    max-width: 720px;
+    flex-direction: column;
+    padding: 70px 0;
+  }
+
+  .dh_policy_content1,
+  .dh_policy_content2 {
+    width: 100%;
+  }
+
+  .dh_policy_calender {
+    display: flex;
+  }
+
+  .dh_policy_calender_div2 {
+    display: none;
+  }
+
+  .dh_policy_calender_part1,
+  .dh_policy_calender_part2 {
+    width: 50%;
+  }
+
+  .dh_policy_calender_part2_div {
+    display: block;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h4 {
+    font-size: 1.4em;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h5 {
+    font-size: 1.3em;
+  }
+
+  .dh_comapany_informations p,
+  .dh_comapany_informations_boxes_sub_content ul {
+    font-size: 1.3em;
+    line-height: 19.5px;
+  }
+
+  .dh_comapany_informations p a {
+    font-size: 1.4rem;
+    line-height: 19.5px;
+  }
+
+  .dh_policy_content2 {
+    height: auto;
+  }
+
+  .dh_comapany_informations_main_heading,
+  .dh_policy_calender_div h3 {
+    font-size: 1.6em;
+  }
+
+  /* Rate Calculator */
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 3.2em;
+  }
+
+  .dh_rate_calculator_form label {
+    font-size: 1.3em;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1536px) {
+  .dh_header_logo img {
+    height: 47px;
+  }
+
+  #dh_main_section h1 {
+    font-size: 7em;
+  }
+
+  #dh_main_section p {
+    font-size: 2.1em;
+  }
+
+  .dh_page_banner {
+    height: 306px;
+  }
+
+  .dh_page_banner h1 {
+    font-size: 7em;
+  }
+
+  .dh_subsection1_mainheading h1,
+  .dh_service_container1_mainheading h1,
+  .dh_subsection2_content1 h1,
+  #dh_subsection4 h1,
+  .dh_subsection5_mainheading h1,
+  .dh_cards_content h1,
+  .dh_contact_heading_section h1:nth-child(2) {
+    font-size: 5.25em;
+  }
+
+  .dh_subsection3_container1_content1 h1 {
+    font-size: 5.25em;
+  }
+
+  #dh_subsection1_mainheader p,
+  #dh_service_container1_mainheader p,
+  #dh_subsection4 p:nth-child(4),
+  .dh_textwriter_name,
+  #dh_subsection5_mainheader p,
+  .dh_cards_content p,
+  .dh_contact_heading_section p {
+    font-size: 1.75em;
+  }
+
+  #dh_subsection5_mainheader p {
+    margin: 12px 190px 60px;
+  }
+
+  .dh_subsection1_container_content h2 a,
+  .dh_service_container2_card h2 a,
+  .dh_cards_box h2 a {
+    font-size: 2.275em;
+  }
+
+  .dh_subsection1_container_content p,
+  .dh_service_container2_card p {
+    font-size: 1.4em;
+  }
+
+  #dh_subsection2 {
+    height: 550px;
+  }
+
+  .dh_subsection2_content1 p {
+    font-size: 1.75em;
+  }
+
+  .dh_subsection2_content1 h2 {
+    margin: 90px 0 15px 0;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(1) {
+    font-size: 4.375em;
+  }
+
+  .dh_subsection2_content2 span p:nth-child(2) {
+    font-size: 2.275em;
+  }
+
+  .dh_subsection3_container1_content2 p:nth-child(1),
+  .dh_subsection3_container1_content2 p:nth-child(2),
+  .dh_subsection3_container1_content2 p:nth-child(3) {
+    font-size: 1.75rem;
+  }
+
+  .dh_subsection3_container2 ul {
+    font-size: 1.4rem;
+  }
+
+  #dh_subsection4 {
+    height: 605px;
+  }
+
+  .dh_subsection4_content {
+    max-width: 745px;
+  }
+
+  #dh_subsection4 p:nth-child(4) {
+    margin: 0 auto 112px;
+  }
+
+  .dh_subscribe_section img:nth-child(1),
+  .dh_subscribe_section_background_color,
+  .dh_working_section img:nth-child(1),
+  .dh_working_section_background_color {
+    height: 260px;
+  }
+
+  .dh_working_section_text,
+  .dh_subscribe_section_text {
+    padding: 27px 0 0 45px;
+  }
+
+  .dh_watch {
+    height: 170px;
+    right: -50px;
+    top: 60px;
+  }
+
+  #dh_subsection6 {
+    max-width: 1080px;
+  }
+
+  .dh_working_section_text h5,
+  .dh_working_section_text div span {
+    font-size: 1.4em;
+  }
+
+  .dh_subscribe_section_checkBox {
+    font-size: 1.4em;
+  }
+
+  #dh_subsection7 {
+    min-height: 260px;
+  }
+
+  #dh_footer_section h1 {
+    font-size: 2.2em;
+  }
+
+  .dh_footer_section_box1_content1,
+  .dh_footer_section_box2 ul,
+  .dh_footer_section_box_content_text,
+  .dh_footer_section_box_content_heading {
+    font-size: 1.4rem;
+  }
+
+  #dh_footer_section .dh_footer_section_box1_content1 p {
+    line-height: 21px;
+  }
+
+  .dh_tracker_container h1 {
+    font-size: 4.375em;
+  }
+
+  .dh_percentage_text h5 {
+    font-size: 1.225em;
+  }
+
+  .dh_cards {
+    padding: 0 30px 80px;
+    grid-gap: 0rem;
+  }
+
+  .dh_cards_box_content1 {
+    width: 323px;
+    height: 246px;
+  }
+
+  .dh_cards_box p {
+    font-size: 1.225em;
+  }
+
+  .dh_cards_box a {
+    width: 323px;
+    height: 246px;
+    margin-bottom: 23px;
+  }
+
+  .dh_customer_faqs_service_section,
+  .dh_details_section_heading {
+    max-width: 940px;
+  }
+
+  .dh_customer_faqs_service_section_details summary p,
+  .dh_customer_faqs_service_section_details p:nth-child(2) {
+    font-size: 1.4rem;
+  }
+
+  .dh_information_box {
+    width: 29.3%;
+    height: 232px;
+  }
+
+  .dh_information_box_text {
+    padding: 38px 40px 24px;
+  }
+
+  .dh_information_box_text h1 {
+    font-size: 3em;
+  }
+
+  .dh_information_box_text div span,
+  .dh_information_box_text div span a,
+  .dh_information_box_text h5 {
+    font-size: 1.4rem;
+    line-height: 21px;
+  }
+
+  .dh_information_box_bottom_img {
+    height: 60%;
+    top: 74px;
+  }
+
+  .dh_estimate_form h1:nth-child(2),
+  .dh_rate_calculator_form h1:nth-child(2) {
+    font-size: 5.25em;
+  }
+
+  .dh_rate_calculator_form label {
+    font-size: 1.4em;
+  }
+
+  .dh_luggage_content1 p,
+  .dh_luggage_content2 P,
+  .dh_break_bulk p,
+  .dh_warehouse_shopping p,
+  .dh_ship p,
+  .dh_international_forwarder p,
+  .dh_air_freight p,
+  .dh_delivery p,
+  .dh_tech_illustration_content1 p,
+  .dh_tech_illustration_content2 p,
+  .dh_luggage_content2 li {
+    font-size: 1.4rem;
+    line-height: 21px;
+  }
+
+  .dh_luggage_content2 h3 {
+    font-size: 1.575rem;
+  }
+
+  .dh_tech_illustration_content2 h1 {
+    font-size: 2.275rem;
+  }
+
+  .dh_tech_illustration_content3 div p:nth-child(2) {
+    font-size: 1.75rem;
+  }
+
+  .dh_form_section h1:nth-child(2) {
+    font-size: 3rem;
+  }
+
+  .dh_warehouse_box {
+    padding: 42px 50px 50px;
+  }
+
+  .dh_warehouse_box_text h1 {
+    font-size: 3.15em;
+  }
+
+  .dh_warehouse_box_text p {
+    font-size: 1.4em;
+  }
+
+  .dh_cart {
+    height: 180px;
+    right: -39px;
+    top: unset;
+    bottom: 30px;
+  }
+
+  .dh_comapany_informations_main_heading,
+  .dh_policy_calender_div h3 {
+    font-size: 2.275em;
+  }
+
+  .dh_comapany_informations p,
+  .dh_comapany_informations_boxes_sub_content ul {
+    font-size: 1.4em;
+    line-height: 21px;
+  }
+
+  .dh_comapany_informations p a {
+    font-size: 1.4rem;
+    line-height: 21px;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h4 {
+    font-size: 1.575em;
+  }
+
+  .dh_comapany_informations_boxes_sub_content h5 {
+    font-size: 1.4em;
+  }
+}
